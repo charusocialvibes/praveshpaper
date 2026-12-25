@@ -1,33 +1,29 @@
-# Pravesh Paper Pvt. Ltd. — Multi-Page Website Build (`Development_and_Builds`)
+# Pravesh Paper Pvt. Ltd. — Official Corporate Website Build
 
-## What Is Built
-- **`index.html`** — Home (utility bar, pure-white logo header, live 28-grade search, royal-blue nav, hero with cropped archive ship banner + GPU 3D hover tilt, 4 overlapping pastel category cards, 5 counters, sidebar preview, Mundra & Libaspur hub cards, 6-step process, illustrative global sourcing SVG map, deep navy footer).
-- **`products.html`** — Full **28 core grades** (`9` Printing, `11` Packaging, `8` Specialty incl. `Greaseproof / Parchment / OGR Paper` and `Chapati Wrapper Paper`) with live category filters & keyword search.
-- **`services.html`** — Confirmed hub capability matrix (**Mundra = Slitting only**; **Libaspur = Slitting, Sheeting, Packaging & Rewinding**) + 6-step workflow.
-- **`about.html`** — Confirmed 2002 heritage, 4 roles, regional sourcing (`US`, `Europe`, `Far East Asia` — mill names private).
-- **`enquiry.html`** — `+91` RFQ form with `?grade=...` pre-fill across all 28 grades + direct email/WhatsApp dispatch hook.
-- **`contact.html`** — Locked MCA Delhi HQ address (`V/2389, Room No. 105 (Mezzanine Floor), Chatta Shahji, Chawri Bazar, Delhi – 110006, India`), `info@praveshpaper.com`, GBP link, pending markers for phone/WhatsApp/hours.
-- **`robots.txt`, `sitemap.xml`, `.htaccess`** — Fixes the missing SEO files identified in the PHP backup and maps `301` redirects from old `.php` URLs.
+## Brand Design System
+Strict alignment to the original **Pravesh Paper** blue-globe logo identity:
 
-## Assets Used
-- Real brand logo: `assets/img/logo.jpg` (placed on pure `#FFFFFF` surface).
-- Extracted clean, non-watermarked archive photos from the PHP backup (`download_praveshpaper_1797932825_54844.tar.gz`), excluding `shutterstock_*` and dated clipart (`contact.jpg`, jagged cutouts):
-  - `hero-container-ship.jpg` & `hero-kraft-reels.jpg` (bottom baked-in banner cleanly cropped off)
-  - `warehouse-jumbo-reels.jpg` (`images/about.JPG`)
-  - `white-paper-rolls.jpg` (`images/quality.jpg`)
-  - `assets/img/grades/*.jpg` (all 27 original `upload/2/*.jpg` mapped 1-to-1 + `Poly-paper.jpg` used as representative visual for `Chapati Wrapper Paper`).
+| Token | Hex | Purpose |
+|---|---|---|
+| Deep Blue | `#082B43` | Primary brand colour (utility bar, hero, KPI band, footer, headings) |
+| Logo Blue | `#0A5ED7` | Primary buttons, active nav underline, links, card accents |
+| Sky Blue | `#00B4FF` | Subtle highlights, hairlines, SVG route arcs, dark-surface icons |
+| Light Blue | `#E6F4FF` | Alternate section backgrounds, header divider, soft pills |
+| Text Grey | `#4B5563` | Body text & descriptions |
+| White | `#FFFFFF` | Dominant surface (header, cards, main content bands) |
+| Accent Orange | `#F47732` | Sparing hero primary CTA accent & India map marker |
 
-> **Note:** Delete `_php_ref/` before deploying publicly to cPanel/hosting. Keep it only while migrating legacy copy.
+- **Typography:** `Poppins` (`500–800`) for headings, navigation & buttons; `Inter` (`400–700`) for body text, tables & forms.
+- **Header:** Pure `#FFFFFF` background with generous logo spacing, `#082B43` links, `#0A5ED7` active indicator & primary CTA, `#E6F4FF` bottom border.
 
-## Pending Owner Confirmations Before Live Launch
-Owner Requirements Form: https://forms.gle/PvmDDwaiJAzhPUAh6  
-Tracker Sheet: https://docs.google.com/spreadsheets/d/1SQNn1YgXC8uA_HnZaPOIp_xoRPmV_VQOPOjtXFihBtY/edit
+## Pages
+- **`index.html`** — Home (hero w/ HD logo-wrapped truck cutout, faded country-flag marquee, Why Choose Us collage, KPI band, 3-card product families, live 34-grade catalog preview, Mundra & Libaspur hubs, quote band, SVG trade-routes map, deep-blue footer).
+- **`products.html`** — Full **34 core grades** (`11` Printing, `13` Packaging, `10` Specialty) with live category filters & search.
+- **`services.html`** — Hub capability matrix & 3-step import flow (**Mundra = exclusive import arrival, clearance, slitting & direct customer dispatch**; **Libaspur = receives stock from Mundra, no direct imports; slitting, sheeting, packaging & rewinding**).
+- **`about.html`** — 2002 heritage, 4 core roles, 5 global sourcing markets.
+- **`enquiry.html`** — `+91` RFQ form with `?grade=...` pre-fill across all 34 grades + WhatsApp (`+91 95990 82338`) & `sales@praveshpaper.com` dispatch.
+- **`contact.html`** — Delhi HQ (`V/2389, Room No. 105 (Mezzanine Floor), Chatta Shahji, Chawri Bazar, Delhi – 110006`), phone, emails, hours & GBP link.
+- **`hero-section.html`** — Standalone hero preview.
+- **`robots.txt`, `sitemap.xml`, `.htaccess`** — SEO basics & legacy `.php` `301` redirects.
 
-Update **`window.PP_CONFIG`** in `assets/js/site.js` once confirmed:
-1. Primary sales phone & WhatsApp Business number (`salesPhone`, `whatsappNumber`).
-2. Official operating hours (`businessHours`).
-3. Form backend / alert email endpoint (`alertEndpoint` — e.g., Formspree, PHP mailer, or Google Apps Script webhook).
-4. Exact GSM range & Reel/Sheet status per grade inside `window.PP_GRADES` in `assets/js/site.js`.
-5. Storage capacity (`sq. ft.`), real photos/videos of Mundra & Libaspur hubs, and whether street addresses should be public.
-6. Confirm About/Vision/Mission copy, GST display in footer, optional extra grades, active certs (FSC/PEFC/ISO), and real testimonials.
-7. Hosting/DNS access & `paperimporterdelhi.com` `301` decision.
+> Exclude `desktop.ini`, `hero-section.html`, and `start-preview-8080.ps1` when deploying to production hosting.

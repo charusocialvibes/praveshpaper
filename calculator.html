@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#082B43" />
+  <title>Paper Weight Calculator | Pravesh Paper Pvt. Ltd.</title>
+  <meta name="description" content="Calculate paper sheet weight accurately in grams, kilograms and metric tonnes (MT) using GSM, dimensions (mm, cm, inches, metres) and quantity." />
+  <link rel="icon" type="image/png" href="assets/img/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="sl-header">
+    <div class="sl-topbar">
+      <div class="container sl-topbar-in">
+        <div class="sl-topbar-left">
+          <span class="sl-topbar-item"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Chawri Bazar, Delhi &ndash; 110006</span>
+          <span class="sl-topbar-item"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg><a href="mailto:info@praveshpaper.com">info@praveshpaper.com</a></span>
+          <span class="sl-topbar-item"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Mon&ndash;Sat: 10:30 AM &ndash; 7:00 PM</span>
+        </div>
+        <div class="sl-topbar-right">
+          <span>Sales Desk:</span>
+          <a href="tel:+919599082338" style="color:#FFFFFF;font-weight:600;">+91 95990 82338</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="sl-navbar">
+      <div class="container sl-navbar-in">
+        <a class="sl-brand" href="index.html" aria-label="Pravesh Paper Pvt. Ltd. home">
+          <img src="assets/img/logo.jpg" alt="Pravesh Paper — Complete Paper Solutions" width="128" height="70" />
+        </a>
+
+        <div class="sl-search-wrap" role="search">
+          <label class="sr-only" for="globalSearch">Search paper grades</label>
+          <div class="sl-search-box">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+            <input id="globalSearch" class="sl-search-input" type="search" autocomplete="off" placeholder="Search grades (e.g., SBS, C2S, KLB, CCK...)" aria-expanded="false" aria-controls="globalSearchDrop" />
+          </div>
+          <div id="globalSearchDrop" class="sl-search-drop" role="listbox" aria-label="Product search suggestions"></div>
+        </div>
+
+        <nav id="navLinks" class="sl-nav-links" aria-label="Primary navigation">
+          <a href="index.html">Home</a>
+          <a href="products.html">Products</a>
+          <a href="calculator.html" aria-current="page">Calculator</a>
+          <a href="services.html">Services</a>
+          <a href="about.html">About Us</a>
+          <a href="contact.html">Contact</a>
+          <div class="sl-nav-mobile-actions">
+            <a class="sl-mob-quote" href="enquiry.html">Request Quote</a>
+            <a class="sl-mob-call" href="tel:+919599082338">Call +91 95990 82338</a>
+          </div>
+        </nav>
+
+        <div class="sl-quote-wing">
+          <a class="sl-quote-btn" href="enquiry.html">Request Quote</a>
+        </div>
+
+        <div class="sl-mobile-controls">
+          <button id="mobileSearchBtn" class="mobile-icon-btn" type="button" aria-expanded="false" aria-controls="mobileSearchBar" aria-label="Search products">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+          </button>
+          <button id="mobileMenuBtn" class="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle menu">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+            Menu
+          </button>
+        </div>
+      </div>
+
+      <div id="mobileSearchBar" class="sl-mobile-search-bar">
+        <div class="container">
+          <div class="sl-search-wrap sl-search-wrap--mob" role="search">
+            <label class="sr-only" for="mobileSearchInput">Search paper grades</label>
+            <div class="sl-search-box">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+              <input id="mobileSearchInput" class="sl-search-input" type="search" autocomplete="off" placeholder="Search SBS, C2S, KLB, Thermal..." aria-expanded="false" aria-controls="mobileSearchDrop" />
+            </div>
+            <div id="mobileSearchDrop" class="sl-search-drop" role="listbox" aria-label="Mobile product search suggestions"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero-subpage">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Paper Weight Calculator</span></div>
+        <h1>Paper Weight &amp; Sheet Calculator</h1>
+        <p>Calculate sheet count from order weight (kg) or total weight from sheets &mdash; defaults set to standard Indian trade units (inches &amp; kg).</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="calc-layout">
+          <!-- Input Panel -->
+          <form id="calcForm" class="calc-card" novalidate aria-label="Paper sheet weight calculator inputs">
+            <div class="calc-card-head">
+              <span class="calc-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2"/><rect x="8" y="6" width="8" height="4" rx="1"/><path d="M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01M16 18h.01"/></svg>
+              </span>
+              <div>
+                <h2>Sheet Specifications</h2>
+                <p>Default: sizes in inches &amp; quantity in kg.</p>
+              </div>
+            </div>
+
+            <div class="calc-mode-toggle" role="group" aria-label="Calculation mode">
+              <button type="button" class="calc-mode-btn active" data-calc-mode="kg" aria-pressed="true">Quantity in KG</button>
+              <button type="button" class="calc-mode-btn" data-calc-mode="sheets" aria-pressed="false">Quantity in Sheets</button>
+            </div>
+
+            <div class="calc-fields">
+              <div class="field">
+                <label for="calcGsm">Paper GSM *</label>
+                <input id="calcGsm" name="gsm" type="number" min="0.01" step="any" inputmode="decimal" value="130" placeholder="e.g., 130" aria-describedby="errGsm" required />
+                <span id="errGsm" class="calc-error" role="alert"></span>
+              </div>
+
+              <div class="calc-dim-grid">
+                <div class="field">
+                  <label for="calcWidth">Sheet Width *</label>
+                  <div class="calc-unit-group">
+                    <input id="calcWidth" name="width" type="number" min="0.0001" step="any" inputmode="decimal" value="23" placeholder="e.g., 23" aria-describedby="errWidth" required />
+                    <label class="sr-only" for="calcWidthUnit">Width unit</label>
+                    <select id="calcWidthUnit" name="widthUnit">
+                      <option value="in" selected>inches</option>
+                      <option value="mm">mm</option>
+                      <option value="cm">cm</option>
+                      <option value="m">metres</option>
+                    </select>
+                  </div>
+                  <span id="errWidth" class="calc-error" role="alert"></span>
+                </div>
+
+                <div class="field">
+                  <label for="calcLength">Sheet Length *</label>
+                  <div class="calc-unit-group">
+                    <input id="calcLength" name="length" type="number" min="0.0001" step="any" inputmode="decimal" value="36" placeholder="e.g., 36" aria-describedby="errLength" required />
+                    <label class="sr-only" for="calcLengthUnit">Length unit</label>
+                    <select id="calcLengthUnit" name="lengthUnit">
+                      <option value="in" selected>inches</option>
+                      <option value="mm">mm</option>
+                      <option value="cm">cm</option>
+                      <option value="m">metres</option>
+                    </select>
+                  </div>
+                  <span id="errLength" class="calc-error" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="calc-chips-wrap">
+                <span class="calc-chips-label">Common sheet sizes (inches):</span>
+                <div class="calc-chips">
+                  <button type="button" class="calc-chip" data-sheet-size data-w="23" data-l="36">23&Prime; &times; 36&Prime;</button>
+                  <button type="button" class="calc-chip" data-sheet-size data-w="20" data-l="30">20&Prime; &times; 30&Prime;</button>
+                  <button type="button" class="calc-chip" data-sheet-size data-w="25" data-l="36">25&Prime; &times; 36&Prime;</button>
+                  <button type="button" class="calc-chip" data-sheet-size data-w="18" data-l="23">18&Prime; &times; 23&Prime;</button>
+                </div>
+              </div>
+
+              <div class="field">
+                <label id="calcQtyLabel" for="calcQty">Quantity (in kg) *</label>
+                <input id="calcQty" name="qty" type="number" min="0.01" step="any" inputmode="decimal" value="1000" placeholder="e.g., 1000" aria-describedby="errQty" required />
+                <span id="errQty" class="calc-error" role="alert"></span>
+              </div>
+
+              <div class="field">
+                <label for="calcGrade">Paper Grade <span class="calc-optional">(Optional)</span></label>
+                <select id="calcGrade" name="grade">
+                  <option value="">Select a paper grade (optional)...</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="calc-actions">
+              <button id="calcSubmitBtn" class="btn btn-blue" type="submit">Calculate Sheets</button>
+              <button id="calcResetBtn" class="btn btn-outline" type="button">Reset</button>
+            </div>
+          </form>
+
+          <!-- Results Panel -->
+          <div class="calc-right">
+            <section id="calcResultPanel" class="calc-result-panel" aria-live="polite" aria-label="Calculated paper weight results">
+              <div class="calc-result-head">
+                <div>
+                  <span class="calc-res-eyebrow">Calculation Result</span>
+                  <p id="resSummary" class="calc-res-summary">130 GSM &bull; 23 in &times; 36 in &bull; 1,000 kg (1 MT)</p>
+                </div>
+                <button id="calcCopyBtn" class="btn btn-outline btn-sm calc-copy-btn" type="button">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                  Copy Results
+                </button>
+              </div>
+              <p id="calcCopyStatus" class="calc-copy-status" role="status" aria-live="polite"></p>
+
+              <div class="calc-hero-metrics">
+                <div class="calc-metric-primary">
+                  <span id="resPrimaryLabel1">Estimated Total Sheets</span>
+                  <strong id="resPrimaryVal1" class="mono">14,400 sheets</strong>
+                </div>
+                <div class="calc-metric-primary calc-metric-primary--alt">
+                  <span id="resPrimaryLabel2">Approx. Reams (500 Sheets)</span>
+                  <strong id="resPrimaryVal2" class="mono">28.8 reams</strong>
+                </div>
+              </div>
+
+              <div class="calc-metric-grid">
+                <div class="calc-metric-tile">
+                  <span>Weight per Sheet</span>
+                  <strong id="resPerSheetG" class="mono">69.445 g</strong>
+                </div>
+                <div class="calc-metric-tile">
+                  <span>500-Sheet Ream Wt.</span>
+                  <strong id="resReamKg" class="mono">34.72 kg</strong>
+                </div>
+                <div class="calc-metric-tile">
+                  <span>Total Paper Area</span>
+                  <strong id="resTotalArea" class="mono">7,692.31 m&sup2;</strong>
+                  <small id="resSheetArea" class="mono">0.5342 m&sup2; / sheet</small>
+                </div>
+              </div>
+            </section>
+
+            <!-- Business Enquiry Integration -->
+            <div class="calc-enquiry-card">
+              <div>
+                <h3>Need paper for your next order?</h3>
+                <p>Send these calculated specifications directly into the enquiry form to get pricing and availability.</p>
+              </div>
+              <a id="calcQuoteLink" class="btn btn-blue" href="enquiry.html">Request a Quote</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Formula Transparency Card -->
+        <div class="calc-formula-card">
+          <h3>Calculation Formula Used</h3>
+          <div class="calc-formula-grid">
+            <div>
+              <strong>Sheet Area (m&sup2;)</strong>
+              <span>Width (m) &times; Length (m) &nbsp;(1 in = 0.0254 m)</span>
+            </div>
+            <div>
+              <strong>Weight per Sheet (kg)</strong>
+              <span>GSM &times; Sheet Area (m&sup2;) &divide; 1,000</span>
+            </div>
+            <div>
+              <strong>Total Sheets (from kg)</strong>
+              <span>Order Weight (kg) &divide; Weight per Sheet (kg)</span>
+            </div>
+            <div>
+              <strong>500-Sheet Ream Weight</strong>
+              <span>Weight per Sheet (kg) &times; 500</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-logo-wrap"><img class="footer-logo" src="assets/img/logo.jpg" alt="Pravesh Paper Pvt. Ltd." width="108" height="58" /></div>
+        <p class="footer-about">Complete Paper Solutions &mdash; importer, indentor, convertor and distributor of printing, packaging and specialty paper &amp; board grades.</p>
+        <p class="footer-legal-line"><strong>Pravesh Paper Pvt. Ltd.</strong></p>
+      </div>
+      <div class="footer-col">
+        <h4>Product Categories</h4>
+        <ul class="footer-links">
+          <li><a href="products.html?cat=Printing">Printing &amp; Writing (11)</a></li>
+          <li><a href="products.html?cat=Packaging">Packaging &amp; Kraft (13)</a></li>
+          <li><a href="products.html?cat=Specialty">Specialty &amp; Industrial (10)</a></li>
+          <li><a href="products.html">All 34 Grades</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul class="footer-links">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Warehousing &amp; Converting</a></li>
+          <li><a href="calculator.html">Paper Weight Calculator</a></li>
+          <li><a href="enquiry.html">Request Quote</a></li>
+          <li><a href="contact.html">Contact Office</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Registered Office</h4>
+        <p class="footer-about" style="margin-bottom:8px;">V/2389, Room No. 105 (Mezzanine Floor), Chatta Shahji, Chawri Bazar, Delhi &ndash; 110006, India</p>
+        <p class="footer-legal-line" style="margin-bottom:4px;">Phone: <a href="tel:+919599082338" style="text-decoration:underline;">+91 95990 82338</a></p>
+        <p class="footer-legal-line" style="margin-bottom:4px;">Email: <a href="mailto:info@praveshpaper.com" style="text-decoration:underline;">info@praveshpaper.com</a></p>
+        <p class="footer-legal-line">Mon&ndash;Sat: 10:30 AM &ndash; 7:00 PM &bull; Sun Closed</p>
+      </div>
+    </div>
+  </footer>
+  <div class="footer-bottom">
+    <div class="container footer-bottom-in">
+      <span>&copy; <span class="js-year">2026</span> Pravesh Paper Pvt. Ltd. All rights reserved.</span>
+      <span>Hubs: Mundra, Gujarat &amp; Libaspur, Delhi</span>
+    </div>
+  </div>
+
+  <a class="floating-cta" href="https://wa.me/919599082338?text=Hello%20Pravesh%20Paper%2C%20I%20would%20like%20to%20enquire%20about%20paper%20grades." target="_blank" rel="noopener" aria-label="Chat on WhatsApp" title="WhatsApp sales (+91 95990 82338)">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.004 3.2c-7.07 0-12.8 5.73-12.8 12.8 0 2.256.59 4.458 1.71 6.398L3.09 28.8l6.58-1.726A12.74 12.74 0 0 0 16.004 28.8c7.07 0 12.8-5.73 12.8-12.8s-5.73-12.8-12.8-12.8zm0 23.436c-1.916 0-3.794-.516-5.432-1.488l-.39-.232-4.042 1.06 1.078-3.94-.254-.404a10.61 10.61 0 0 1-1.624-5.632c0-5.868 4.774-10.64 10.664-10.64 2.848 0 5.524 1.11 7.536 3.124a10.58 10.58 0 0 1 3.122 7.522c0 5.872-4.784 10.63-10.658 10.63zm5.842-7.968c-.32-.16-1.894-.934-2.188-1.04-.294-.108-.508-.16-.722.16-.214.32-.828 1.04-1.016 1.254-.186.214-.374.24-.694.08-.32-.16-1.352-.498-2.576-1.588-.952-.85-1.594-1.898-1.78-2.218-.188-.32-.02-.492.14-.652.144-.144.32-.374.48-.56.16-.188.214-.32.32-.534.108-.214.054-.4-.026-.56-.08-.16-.722-1.738-.988-2.38-.26-.624-.524-.54-.722-.55l-.614-.01c-.214 0-.56.08-.854.4-.294.32-1.122 1.096-1.122 2.672s1.148 3.098 1.308 3.312c.16.214 2.26 3.452 5.476 4.84.764.33 1.362.528 1.828.674.768.244 1.466.21 2.018.128.616-.092 1.894-.774 2.16-1.522.268-.748.268-1.39.188-1.522-.08-.134-.294-.214-.614-.374z"/></svg>
+  </a>
+
+  <script src="assets/js/site.js" defer></script>
+  <script src="assets/js/calculator.js" defer></script>
+</body>
+</html>
