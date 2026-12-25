@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Request a Quote (RFQ) | Pravesh Paper Pvt. Ltd.</title>
+  <meta name="description" content="Submit a bulk paper or board enquiry for 24+ printing, packaging and specialty grades — direct WhatsApp (+91 95990 82338) and sales@praveshpaper.com routing." />
+  <link rel="icon" type="image/png" href="assets/img/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <div class="utility-bar">
+    <div class="container utility-in">
+      <div class="utility-group">
+        <span class="utility-item"><a href="tel:+919599082338"><strong>+91 95990 82338</strong></a></span>
+        <span class="utility-item"><a href="mailto:info@praveshpaper.com">info@praveshpaper.com</a></span>
+      </div>
+      <div class="utility-group">
+        <span class="utility-item">Mon&ndash;Sat: 10:30 AM &ndash; 7:00 PM &bull; Sun Closed</span>
+        <span class="utility-item">Est. <strong>2002</strong></span>
+      </div>
+    </div>
+  </div>
+
+  <header class="brand-header">
+    <div class="container brand-header-in">
+      <a class="brand-logo-link" href="index.html"><img class="brand-logo" src="assets/img/logo.jpg" alt="Pravesh Paper — Complete Paper Solutions" width="136" height="74" /></a>
+      <div class="header-search" role="search">
+        <label class="sr-only" for="globalSearch">Search paper and board grades</label>
+        <svg class="icon header-search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="globalSearch" class="header-search-input" type="search" placeholder="Search grades" autocomplete="off" />
+        <div id="globalSearchDrop" class="search-dropdown" role="listbox" aria-label="Search suggestions"></div>
+      </div>
+      <div class="header-actions"><a class="btn btn-gold btn-sm" href="products.html">Browse 24+ grades</a></div>
+    </div>
+  </header>
+
+  <nav class="main-nav" aria-label="Primary navigation">
+    <div class="container main-nav-in">
+      <div class="nav-left">
+        <a class="nav-all-btn" href="products.html">All grades</a>
+        <div id="navLinks" class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="products.html?cat=Printing">Printing</a>
+          <a href="products.html?cat=Packaging">Packaging</a>
+          <a href="products.html?cat=Specialty">Specialty</a>
+          <a href="services.html">Services</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+      <div style="display:flex;align-items:center;gap:10px;">
+        <a class="nav-right-link" href="enquiry.html" aria-current="page">Request RFQ</a>
+        <button id="mobileMenuBtn" class="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="navLinks">Menu</button>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main">
+    <section class="hero-subpage">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Request a quote</span></div>
+        <h1>Request a paper or board quote</h1>
+        <p>Share your grade, GSM, reel/sheet dimensions, quantity and city &mdash; dispatch instantly to WhatsApp (+91 95990 82338) or sales@praveshpaper.com.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split-2" style="align-items:start;">
+        <form id="rfqForm" class="form-card" aria-label="Paper quotation request form">
+          <h2 style="margin:0 0 6px;font-size:1.35rem;">Enquiry details</h2>
+          <p style="margin:0 0 20px;font-size:14px;color:var(--text-muted);">Fields marked * are required. Submitting prepares your enquiry for one-click dispatch to WhatsApp or email.</p>
+
+          <div class="form-grid">
+            <div class="field">
+              <label for="rfqName">Full name *</label>
+              <input id="rfqName" name="name" type="text" required placeholder="Your name" />
+            </div>
+            <div class="field">
+              <label for="rfqCompany">Company name</label>
+              <input id="rfqCompany" name="company" type="text" placeholder="Press / converter / trading firm" />
+            </div>
+            <div class="field">
+              <label for="rfqPhone">Mobile / WhatsApp *</label>
+              <div class="phone-wrap">
+                <span class="phone-cc mono">+91</span>
+                <input id="rfqPhone" name="phone" type="tel" required pattern="[0-9\s\-]{8,14}" placeholder="10-digit number" />
+              </div>
+            </div>
+            <div class="field">
+              <label for="rfqEmail">Business email</label>
+              <input id="rfqEmail" name="email" type="email" placeholder="name@company.com" />
+            </div>
+            <div class="field field-full">
+              <label for="rfqGrade">Paper / board grade *</label>
+              <select id="rfqGrade" name="grade" required>
+                <option value="">Select from available grades...</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="rfqFormat">Preferred supply format</label>
+              <select id="rfqFormat" name="format">
+                <option value="Reel">Reel / Roll</option>
+                <option value="Sheet">Sheet</option>
+                <option value="Both / Flexible">Both / Flexible</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="rfqQty">GSM, size &amp; approx. quantity (MT)</label>
+              <input id="rfqQty" name="qty" type="text" placeholder="e.g., 130 GSM, 23x36 in, 5 MT" />
+            </div>
+            <div class="field field-full">
+              <label for="rfqNotes">Delivery city &amp; notes</label>
+              <textarea id="rfqNotes" name="notes" rows="4" placeholder="Prime or stocklot preference, delivery city, packing instructions, dispatch schedule..."></textarea>
+            </div>
+          </div>
+
+          <div style="margin-top:20px;display:flex;flex-wrap:wrap;gap:12px;">
+            <button class="btn btn-gold" type="submit">Prepare quote request</button>
+            <a class="btn btn-wa" href="https://wa.me/919599082338?text=Hello%20Pravesh%20Paper%2C%20I%20would%20like%20a%20paper%20quote." target="_blank" rel="noopener">WhatsApp directly</a>
+          </div>
+          <div id="rfqNotice" class="form-notice" role="status" aria-live="polite"></div>
+        </form>
+
+        <div style="display:grid;gap:16px;">
+          <div class="photo-panel">
+            <img src="assets/img/white-paper-rolls.jpg" alt="White converted paper rolls ready for packaging and printing" width="600" height="600" style="height:260px;object-fit:contain;background:var(--bg-white);padding:12px;" />
+            <div class="photo-panel-caption">Paper &amp; board reel supply across India.</div>
+          </div>
+
+          <div class="info-card">
+            <h3>What to include for faster quoting</h3>
+            <p>1. Exact grade name (e.g., C2S Gloss, SBS / FBB, KLB, CCK, Medical)<br />
+               2. Target GSM range and Reel vs. Sheet preference<br />
+               3. Width / sheet dimensions and approximate tonnage<br />
+               4. Prime or Stocklot preference &amp; delivery city</p>
+          </div>
+
+          <div class="info-card" style="background:var(--pastel-sky-bg);border-color:var(--pastel-sky-border);">
+            <h3>Direct sales desk</h3>
+            <p><strong>Phone / WhatsApp:</strong> <a href="tel:+919599082338" style="color:var(--blue-link);font-weight:700;text-decoration:underline;">+91 95990 82338</a></p>
+            <p><strong>Enquiries:</strong> <a href="mailto:sales@praveshpaper.com" style="color:var(--blue-link);font-weight:700;text-decoration:underline;">sales@praveshpaper.com</a></p>
+            <p><strong>General:</strong> <a href="mailto:info@praveshpaper.com" style="color:var(--blue-link);text-decoration:underline;">info@praveshpaper.com</a></p>
+            <p style="font-size:13px;color:var(--text-secondary);">Mon&ndash;Sat: 10:30 AM &ndash; 7:00 PM &bull; Sun Closed</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-logo-wrap"><img class="footer-logo" src="assets/img/logo.jpg" alt="Pravesh Paper Pvt. Ltd." width="96" height="52" /></div>
+        <p class="footer-about">Complete Paper Solutions &mdash; importer, indentor, convertor and distributor of printing, packaging and specialty paper &amp; board grades since 2002.</p>
+        <p class="footer-legal-line"><strong>Pravesh Paper Pvt. Ltd.</strong></p>
+      </div>
+      <div class="footer-col">
+        <h4>Product categories</h4>
+        <ul class="footer-links">
+          <li><a href="products.html?cat=Printing">Printing &amp; writing (11)</a></li>
+          <li><a href="products.html?cat=Packaging">Packaging &amp; kraft (13)</a></li>
+          <li><a href="products.html?cat=Specialty">Specialty &amp; industrial (10)</a></li>
+          <li><a href="products.html">All 34 grades</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul class="footer-links">
+          <li><a href="about.html">About us</a></li>
+          <li><a href="services.html">Hubs &amp; converting</a></li>
+          <li><a href="enquiry.html">Request a quote</a></li>
+          <li><a href="contact.html">Contact Delhi HQ</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Registered office</h4>
+        <p class="footer-about" style="margin-bottom:8px;">V/2389, Room No. 105 (Mezzanine Floor), Chatta Shahji, Chawri Bazar, Delhi &ndash; 110006, India</p>
+        <p class="footer-legal-line" style="margin-bottom:4px;">Phone / WhatsApp: <a href="tel:+919599082338" style="text-decoration:underline;">+91 95990 82338</a></p>
+        <p class="footer-legal-line" style="margin-bottom:4px;">Email: <a href="mailto:info@praveshpaper.com" style="text-decoration:underline;">info@praveshpaper.com</a></p>
+        <p class="footer-legal-line">Mon&ndash;Sat: 10:30 AM &ndash; 7:00 PM &bull; Sun Closed</p>
+      </div>
+    </div>
+  </footer>
+  <div class="footer-bottom">
+    <div class="container footer-bottom-in">
+      <span>&copy; <span class="js-year">2026</span> Pravesh Paper Pvt. Ltd. All rights reserved.</span>
+      <span>Hubs: Mundra (Gujarat) &amp; Libaspur (Delhi)</span>
+    </div>
+  </div>
+
+  <script src="assets/js/site.js" defer></script>
+</body>
+</html>

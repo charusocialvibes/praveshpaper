@@ -1,0 +1,28 @@
+# Pravesh Paper Pvt. Ltd. — Apache Redirects & Security Headers Template
+RewriteEngine On
+
+# Force HTTPS
+RewriteCond %{HTTPS} off
+RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# 301 Redirects from legacy PHP site to new pages
+Redirect 301 /index.php /
+Redirect 301 /about.php /about.html
+Redirect 301 /printing-grades.php /products.html?cat=Printing
+Redirect 301 /packaging-grades.php /products.html?cat=Packaging
+Redirect 301 /specialty-grades.php /products.html?cat=Specialty
+Redirect 301 /product.php /products.html
+Redirect 301 /enquiry.php /enquiry.html
+Redirect 301 /contact.php /contact.html
+Redirect 301 /feedback.php /contact.html
+Redirect 301 /thanks.php /enquiry.html
+
+# Block access to reference folder if accidentally uploaded
+RedirectMatch 404 ^/_php_ref/
+
+# Basic security headers
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+  Header set X-Frame-Options "SAMEORIGIN"
+</IfModule>

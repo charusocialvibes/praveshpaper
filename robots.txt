@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /_php_ref/
+
+Sitemap: https://praveshpaper.com/sitemap.xml
