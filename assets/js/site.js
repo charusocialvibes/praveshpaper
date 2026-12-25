@@ -242,6 +242,103 @@ window.PP_GRADES = [
   bindSearchWidget("globalSearch", "globalSearchDrop");
   bindSearchWidget("mobileSearchInput", "mobileSearchDrop");
 
+  /* 2b. Header Products Dropdown (3-column mega-menu + mobile accordion) */
+  var navDropdowns = document.querySelectorAll(".nav-dropdown");
+  if (navDropdowns.length) {
+    var ddCats = [
+      { key: "Printing", label: "Printing & Writing" },
+      { key: "Packaging", label: "Packaging & Kraft" },
+      { key: "Specialty", label: "Specialty & Industrial" }
+    ];
+    var desktopColsHtml = ddCats.map(function (c) {
+      var items = window.PP_GRADES.filter(function (g) { return g.cat === c.key; });
+      return '<div class="nav-dd-col">' +
+        '<a class="nav-dd-col-head" href="products.html?cat=' + encodeURIComponent(c.key) + '">' +
+          escapeHtml(c.label) + '<span>' + items.length + '</span>' +
+        '</a>' +
+        '<ul class="nav-dd-list">' +
+          items.map(function (g) {
+            return '<li><a href="product.html?id=' + encodeURIComponent(g.id) + '">' + escapeHtml(g.name) + '</a></li>';
+          }).join("") +
+        '</ul>' +
+      '</div>';
+    }).join("");
+
+    var mobileLinksHtml = ddCats.map(function (c) {
+      var cnt = window.PP_GRADES.filter(function (g) { return g.cat === c.key; }).length;
+      return '<a href="products.html?cat=' + encodeURIComponent(c.key) + '">' + escapeHtml(c.label) + ' (' + cnt + ')</a>';
+    }).join("") +
+      '<a class="nav-dd-mob-all" href="products.html">View All ' + window.PP_GRADES.length + ' Grades &rarr;</a>';
+
+    navDropdowns.forEach(function (dd) {
+      var menu = dd.querySelector(".nav-dd-menu");
+      var toggle = dd.querySelector(".nav-dd-toggle");
+      var closeTimer = null;
+
+      function setOpen(open) {
+        if (closeTimer) { clearTimeout(closeTimer); closeTimer = null; }
+        dd.classList.toggle("is-open", open);
+        if (toggle) toggle.setAttribute("aria-expanded", String(open));
+      }
+      function scheduleClose() {
+        if (closeTimer) clearTimeout(closeTimer);
+        closeTimer = setTimeout(function () { setOpen(false); }, 180);
+      }
+
+      if (menu) {
+        menu.innerHTML =
+          '<div class="nav-dd-scroll">' +
+            '<div class="nav-dd-grid">' + desktopColsHtml + '</div>' +
+            '<div class="nav-dd-footer">' +
+              '<span><strong>Supply Formats:</strong> Original Reel &bull; Slit Reel &bull; Custom Sheets</span>' +
+              '<a class="nav-dd-all" href="products.html">View All ' + window.PP_GRADES.length + ' Paper &amp; Board Grades &rarr;</a>' +
+            '</div>' +
+            '<div class="nav-dd-mob-only">' + mobileLinksHtml + '</div>' +
+          '</div>';
+      }
+
+      /* Desktop hover-intent (smooth cursor movement, zero flicker) */
+      dd.addEventListener("pointerenter", function (e) {
+        if (e.pointerType !== "mouse" || window.innerWidth <= 960) return;
+        setOpen(true);
+      });
+      dd.addEventListener("pointerleave", function (e) {
+        if (e.pointerType !== "mouse" || window.innerWidth <= 960) return;
+        scheduleClose();
+      });
+
+      /* Click toggle works cleanly on both desktop and mobile */
+      if (toggle) {
+        toggle.addEventListener("click", function (e) {
+          e.preventDefault();
+          e.stopPropagation();
+          var next = !dd.classList.contains("is-open");
+          setOpen(next);
+          if (!next) toggle.blur();
+        });
+      }
+    });
+
+    document.addEventListener("click", function (e) {
+      if (!e.target.closest(".nav-dropdown")) {
+        navDropdowns.forEach(function (dd) {
+          dd.classList.remove("is-open");
+          var t = dd.querySelector(".nav-dd-toggle");
+          if (t) t.setAttribute("aria-expanded", "false");
+        });
+      }
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") {
+        navDropdowns.forEach(function (dd) {
+          dd.classList.remove("is-open");
+          var t = dd.querySelector(".nav-dd-toggle");
+          if (t) { t.setAttribute("aria-expanded", "false"); t.blur(); }
+        });
+      }
+    });
+  }
+
   /* 3. Render grade card HTML (Single primary action: Request Quote • Links to product.html) */
   function buildGradeCard(g) {
     var detailUrl = "product.html?id=" + encodeURIComponent(g.id);
@@ -255,6 +352,10 @@ window.PP_GRADES = [
           '<h3 class="grade-title"><a href="' + detailUrl + '">' + escapeHtml(g.name) + '</a></h3>' +
           '<div class="grade-specs">' +
             '<span><strong>Applications:</strong> ' + escapeHtml(g.apps) + '</span>' +
+          '</div>' +
+          '<div class="grade-formats" aria-label="Available supply formats">' +
+            '<span class="grade-format-pill">Reel / Roll</span>' +
+            '<span class="grade-format-pill">Sheet (Custom Size)</span>' +
           '</div>' +
         '</div>' +
         '<div class="grade-footer">' +
@@ -317,20 +418,36 @@ window.PP_GRADES = [
               '<p>' + escapeHtml(grade.apps) + '</p>' +
             '</div>' +
 
+            '<div class="pd-block">' +
+              '<h3>Available Supply Formats</h3>' +
+              '<div class="pd-formats-grid">' +
+                '<div class="pd-format-box">' +
+                  '<strong>Reel / Roll Form</strong>' +
+                  '<span>Original mill reels or custom-slit narrower reels. Available at Mundra &amp; Libaspur.</span>' +
+                '</div>' +
+                '<div class="pd-format-box">' +
+                  '<strong>Sheet Form (Custom Sizes)</strong>' +
+                  '<span>Converted to customer dimensions (e.g., 23 &times; 36 in, 20 &times; 30 in) with order-based quantities &amp; bundling. Libaspur, Delhi only.</span>' +
+                '</div>' +
+              '</div>' +
+            '</div>' +
+
             '<div class="pd-specs-card">' +
               '<h3>Supply &amp; Enquiry Information</h3>' +
               '<ul class="pd-spec-list">' +
                 '<li><span>Category</span><strong>' + escapeHtml(grade.cat) + '</strong></li>' +
                 '<li><span>Import Port</span><strong>Mundra Port, Gujarat</strong></li>' +
                 '<li><span>Distribution</span><strong>Direct from Mundra or via Libaspur, Delhi</strong></li>' +
-                '<li><span>Converting</span><strong>Slitting (Mundra &amp; Libaspur); Sheeting, Packaging &amp; Rewinding (Libaspur)</strong></li>' +
+                '<li><span>Mundra Capabilities</span><strong>Original reel supply &amp; slitting only (sheeting not available)</strong></li>' +
+                '<li><span>Libaspur Capabilities</span><strong>Slitting, sheeting, rewinding &amp; protective packaging</strong></li>' +
+                '<li><span>Packaging</span><strong>Protective reel wrap &amp; edge guards; custom sheet bundles (e.g., 500 sheets where requested)</strong></li>' +
                 '<li><span>GSM, Sizes &amp; Terms</span><strong>Confirmed on enquiry</strong></li>' +
               '</ul>' +
             '</div>' +
 
             '<div class="pd-cta-wrap">' +
               '<a class="btn btn-blue" href="enquiry.html?grade=' + encodeURIComponent(grade.name) + '">Request Quote</a>' +
-              '<p class="pd-note">Exact GSM range, reel/sheet dimensions and current availability are shared upon enquiry.</p>' +
+              '<p class="pd-note">Exact GSM range, reel/sheet dimensions, bundle quantity and current availability are confirmed upon enquiry.</p>' +
             '</div>' +
           '</div>' +
         '</div>' +
@@ -612,40 +729,88 @@ window.PP_GRADES = [
       });
     });
   }
-  /* 10. Sticky Stacking-Deck Scroll Motion on Industries We Serve cards */
+  /* 10. Silky-Smooth GPU Sticky Stacking-Deck Motion (Damped rAF + Opacity Scrim) */
   var stackCards = Array.prototype.slice.call(document.querySelectorAll(".industry-row-card"));
   if (stackCards.length > 1 && !prefersReduced) {
-    var stackTicking = false;
-    function updateStackDepth() {
-      stackTicking = false;
-      if (window.innerHeight <= 620) {
-        stackCards.forEach(function (card) {
-          card.style.transform = "";
-          card.style.filter = "";
-        });
-        return;
-      }
-      for (var i = 0; i < stackCards.length - 1; i++) {
-        var card = stackCards[i];
-        var next = stackCards[i + 1];
-        var cRect = card.getBoundingClientRect();
-        var nRect = next.getBoundingClientRect();
-        var overlap = Math.max(0, cRect.bottom - nRect.top);
-        var ratio = Math.min(1, overlap / Math.max(1, cRect.height));
-        var scale = 1 - ratio * 0.045;
-        var bright = 1 - ratio * 0.04;
-        card.style.transform = "scale(" + scale.toFixed(4) + ")";
-        card.style.filter = "brightness(" + bright.toFixed(4) + ")";
+    var stackState = stackCards.map(function () {
+      return { curScale: 1, curY: 0, curDim: 0, tgtScale: 1, tgtY: 0, tgtDim: 0 };
+    });
+    var stackRaf = 0;
+
+    function computeStackTargets() {
+      var disabled = window.innerHeight <= 620;
+      for (var i = 0; i < stackCards.length; i++) {
+        if (disabled || i === stackCards.length - 1) {
+          stackState[i].tgtScale = 1;
+          stackState[i].tgtY = 0;
+          stackState[i].tgtDim = 0;
+          continue;
+        }
+        var cRect = stackCards[i].getBoundingClientRect();
+        var ch = Math.max(1, cRect.height);
+        var depth = 0;
+        for (var j = i + 1; j < stackCards.length; j++) {
+          var nRect = stackCards[j].getBoundingClientRect();
+          var ov = Math.max(0, cRect.bottom - nRect.top);
+          if (ov <= 0) break;
+          depth += Math.min(1, ov / ch);
+        }
+        /* Smooth ease-out curve capped for tasteful deck recession */
+        var norm = Math.min(1, depth / 2.2);
+        var eased = 1 - Math.pow(1 - norm, 1.6);
+        stackState[i].tgtScale = 1 - Math.min(0.085, eased * 0.085);
+        stackState[i].tgtY = -Math.min(8, eased * 8);
+        stackState[i].tgtDim = Math.min(0.11, eased * 0.11);
       }
     }
-    function onStackScroll() {
-      if (!stackTicking) {
-        stackTicking = true;
-        window.requestAnimationFrame(updateStackDepth);
+
+    function stepStackAnimation() {
+      var moving = false;
+      var k = 0.14; /* exponential damping — glides smoothly between scroll ticks */
+      for (var i = 0; i < stackCards.length; i++) {
+        var s = stackState[i];
+        s.curScale += (s.tgtScale - s.curScale) * k;
+        s.curY += (s.tgtY - s.curY) * k;
+        s.curDim += (s.tgtDim - s.curDim) * k;
+
+        if (Math.abs(s.tgtScale - s.curScale) > 0.00025 ||
+            Math.abs(s.tgtY - s.curY) > 0.05 ||
+            Math.abs(s.tgtDim - s.curDim) > 0.0005) {
+          moving = true;
+        } else {
+          s.curScale = s.tgtScale;
+          s.curY = s.tgtY;
+          s.curDim = s.tgtDim;
+        }
+
+        stackCards[i].style.transform =
+          "translate3d(0, " + s.curY.toFixed(2) + "px, 0) scale(" + s.curScale.toFixed(4) + ")";
+        stackCards[i].style.setProperty("--stack-dim", s.curDim.toFixed(4));
+      }
+      if (moving) {
+        stackRaf = window.requestAnimationFrame(stepStackAnimation);
+      } else {
+        stackRaf = 0;
       }
     }
-    window.addEventListener("scroll", onStackScroll, { passive: true });
-    window.addEventListener("resize", onStackScroll, { passive: true });
-    updateStackDepth();
+
+    function kickStackAnimation() {
+      computeStackTargets();
+      if (!stackRaf) {
+        stackRaf = window.requestAnimationFrame(stepStackAnimation);
+      }
+    }
+
+    window.addEventListener("scroll", kickStackAnimation, { passive: true });
+    window.addEventListener("resize", kickStackAnimation, { passive: true });
+    computeStackTargets();
+    stackState.forEach(function (s, idx) {
+      s.curScale = s.tgtScale;
+      s.curY = s.tgtY;
+      s.curDim = s.tgtDim;
+      stackCards[idx].style.transform =
+        "translate3d(0, " + s.curY.toFixed(2) + "px, 0) scale(" + s.curScale.toFixed(4) + ")";
+      stackCards[idx].style.setProperty("--stack-dim", s.curDim.toFixed(4));
+    });
   }
 })();

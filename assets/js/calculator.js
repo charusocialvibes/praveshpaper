@@ -219,7 +219,7 @@
     var lastWidthUnit = widthUnitEl.value;
     var lastLengthUnit = lengthUnitEl.value;
     var latestResult = null;
-    var hasInteracted = false;
+    var hasSubmitted = false;
 
     if (gradeEl && Array.isArray(root.PP_GRADES)) {
       root.PP_GRADES.forEach(function (g) {
@@ -240,7 +240,6 @@
         lastLengthUnit = "in";
         widthEl.value = w;
         lengthEl.value = l;
-        hasInteracted = true;
         renderCalculation(false);
       });
     });
@@ -321,19 +320,33 @@
     }
 
     function renderCalculation(forceShowErrors) {
-      var out = calculatePaper({
-        mode: activeMode,
+      var rawMap = {
         gsm: gsmEl.value.trim(),
         width: widthEl.value.trim(),
-        widthUnit: widthUnitEl.value,
         length: lengthEl.value.trim(),
-        lengthUnit: lengthUnitEl.value,
         quantity: qtyEl.value.trim()
+      };
+      var out = calculatePaper({
+        mode: activeMode,
+        gsm: rawMap.gsm,
+        width: rawMap.width,
+        widthUnit: widthUnitEl.value,
+        length: rawMap.length,
+        lengthUnit: lengthUnitEl.value,
+        quantity: rawMap.quantity
       });
 
       if (!out.ok) {
-        if (forceShowErrors || hasInteracted) showErrors(out.errors);
-        else clearErrors();
+        if (forceShowErrors || hasSubmitted) {
+          showErrors(out.errors);
+        } else {
+          var inlineErrors = {};
+          Object.keys(out.errors).forEach(function (k) {
+            if (rawMap[k] !== "") inlineErrors[k] = out.errors[k];
+          });
+          if (Object.keys(inlineErrors).length > 0) showErrors(inlineErrors);
+          else clearErrors();
+        }
         resetResultsDisplay();
         return false;
       }
@@ -397,18 +410,15 @@
 
     widthUnitEl.addEventListener("change", function () {
       lastWidthUnit = handleUnitSwitch(widthEl, widthUnitEl, lastWidthUnit);
-      hasInteracted = true;
       renderCalculation(false);
     });
     lengthUnitEl.addEventListener("change", function () {
       lastLengthUnit = handleUnitSwitch(lengthEl, lengthUnitEl, lastLengthUnit);
-      hasInteracted = true;
       renderCalculation(false);
     });
 
     [gsmEl, widthEl, lengthEl, qtyEl].forEach(function (el) {
       el.addEventListener("input", function () {
-        hasInteracted = true;
         renderCalculation(false);
       });
     });
@@ -421,7 +431,7 @@
 
     form.addEventListener("submit", function (e) {
       e.preventDefault();
-      hasInteracted = true;
+      hasSubmitted = true;
       renderCalculation(true);
     });
 
@@ -438,7 +448,7 @@
         activeMode = "kg";
         syncModeUI();
         if (gradeEl) gradeEl.value = "";
-        hasInteracted = false;
+        hasSubmitted = false;
         if (copyStatus) copyStatus.textContent = "";
         clearErrors();
         resetResultsDisplay();

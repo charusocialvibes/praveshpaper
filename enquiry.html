@@ -47,7 +47,7 @@
 
         <nav id="navLinks" class="sl-nav-links" aria-label="Primary navigation">
           <a href="index.html">Home</a>
-          <a href="products.html">Products</a>
+          <div class="nav-dropdown"><div class="nav-dd-trigger"><a href="products.html">Products</a><button class="nav-dd-toggle" type="button" aria-expanded="false" aria-label="Toggle products dropdown"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div><div class="nav-dd-menu" role="menu" aria-label="Product categories"></div></div>
           <a href="calculator.html">Calculator</a>
           <a href="services.html">Services</a>
           <a href="about.html">About Us</a>
@@ -118,10 +118,10 @@
             </div>
             <div class="field">
               <label for="rfqFormat">Preferred supply format</label>
-              <select id="rfqFormat" name="format"><option value="Reel">Reel / Roll</option><option value="Sheet">Sheet</option><option value="Both / Flexible">Both / Flexible</option></select>
+              <select id="rfqFormat" name="format"><option value="Original Reel">Original Reel / Roll</option><option value="Slit Reel">Slit Reel (Custom Width)</option><option value="Sheet">Sheet Form (Custom Size)</option><option value="Both / Flexible">Both / Flexible</option></select>
             </div>
             <div class="field"><label for="rfqQty">GSM, size &amp; approx. quantity (MT)</label><input id="rfqQty" name="qty" type="text" placeholder="e.g., 130 GSM, 23x36 in, 5 MT" /></div>
-            <div class="field field-full"><label for="rfqNotes">Delivery city &amp; notes</label><textarea id="rfqNotes" name="notes" rows="4" placeholder="Prime or stocklot preference, delivery city, packing instructions, dispatch schedule..."></textarea></div>
+            <div class="field field-full"><label for="rfqNotes">Delivery city &amp; notes</label><textarea id="rfqNotes" name="notes" rows="4" placeholder="Prime or stocklot preference, delivery city, bundle count (e.g., 500 sheets/bundle) or protective packing notes..."></textarea></div>
           </div>
 
           <div class="btn-row" style="margin-top:22px;">
