@@ -183,13 +183,13 @@
                 <label for="heroQuickPhone">Mobile / Phone *</label>
                 <input id="heroQuickPhone" name="phone" type="tel" pattern="[0-9\s\-]{8,14}" placeholder="10-digit number" required />
               </div>
-              <button class="pp-hc-submit" type="submit">Request a Bulk Quotation &rarr;</button>
+              <button class="pp-hc-submit" type="submit">Send Quick Enquiry &rarr;</button>
             </form>
             <div id="heroQuickNotice" class="pp-hc-notice" role="status" aria-live="polite"></div>
 
             <div class="pp-hc-trust">
-              <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Mundra Port Clearance</span>
-              <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>100,000 sq. ft. Storage</span>
+              <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Direct Import Desk</span>
+              <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Pan-India Dispatch</span>
             </div>
           </aside>
         </div>
@@ -269,7 +269,7 @@
 
           <a class="sl-photo-card" href="products.html?cat=Packaging">
             <div class="sl-photo-card-media">
-              <img src="assets/img/hero-kraft-reels.jpg" alt="Packaging board and kraft reels" width="400" height="240" loading="lazy" />
+              <img src="assets/img/grades/sbs.jpg" alt="SBS and FBB packaging board stack" width="400" height="240" loading="lazy" />
               <span class="sl-photo-card-badge" aria-hidden="true">
                 <svg viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="M3.27 6.96 12 12.01l8.73-5.05M12 22.08V12"/></svg>
               </span>
@@ -301,6 +301,50 @@
             </div>
           </a>
         </div>
+        <!-- Integrated Featured Catalog Preview (Same Cohesive Portfolio Section) -->
+        <div class="catalog-embed" id="catalog">
+          <div class="section-head">
+            <div>
+              <h3 class="catalog-embed-title">Featured Paper &amp; Board Grades</h3>
+              <p>Top-selling grades shown first. Open any card for specifications or to request a quote.</p>
+            </div>
+            <a class="btn btn-blue btn-sm" href="products.html">View Full Catalog</a>
+          </div>
+
+          <div class="catalog-layout">
+            <aside class="catalog-sidebar" aria-label="Filter paper grades">
+              <h3 class="sidebar-title">Filter by Category</h3>
+              <div class="filter-btn-group">
+                <button type="button" class="filter-btn active" data-filter-cat="All" aria-pressed="true">
+                  <span>All grades</span>
+                </button>
+                <button type="button" class="filter-btn" data-filter-cat="Printing" aria-pressed="false">
+                  <span>Printing &amp; writing</span>
+                </button>
+                <button type="button" class="filter-btn" data-filter-cat="Packaging" aria-pressed="false">
+                  <span>Packaging &amp; kraft</span>
+                </button>
+                <button type="button" class="filter-btn" data-filter-cat="Specialty" aria-pressed="false">
+                  <span>Specialty &amp; industrial</span>
+                </button>
+              </div>
+
+              <label class="sr-only" for="catalogSearch">Filter grades by keyword</label>
+              <input id="catalogSearch" class="sidebar-search" type="search" placeholder="Search Chromo, FBB, LWC..." />
+
+              <p class="sidebar-note">
+                Specifications &amp; availability confirmed on enquiry.
+              </p>
+            </aside>
+
+            <div>
+              <div class="grade-toolbar">
+                <span id="catalogCount">Featured paper &amp; board grades</span>
+              </div>
+              <div id="catalogGrid" class="grade-grid" data-mode="featured"></div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -313,106 +357,69 @@
           <p>Order paper in original mill reels, slit narrower rolls or custom-cut flat sheets tailored to your production line and order quantity.</p>
         </div>
 
-        <div class="format-grid">
-          <article class="format-card">
-            <div class="format-card-media">
+        <div class="sf-showcase">
+          <span class="sf-or-pill" aria-hidden="true">OR</span>
+
+          <article class="sf-card sf-card--dark">
+            <div class="sf-media">
               <img src="assets/img/hero-kraft-reels.jpg" alt="Original jumbo paper reels prepared for supply" width="900" height="360" loading="lazy" />
-              <span class="format-badge">Original &amp; Slit Reels</span>
+              <span class="sf-icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 1.66 3.58 3 8 3s8-1.34 8-3V6"/><path d="M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3"/></svg>
+              </span>
+              <span class="sf-format-tag">Original &amp; Slit Reels</span>
             </div>
-            <div class="format-card-body">
+            <div class="sf-body">
+              <span class="sf-num" aria-hidden="true">01</span>
+              <span class="sf-eyebrow">Format 01</span>
               <h3>Reel / Roll Form</h3>
-              <p>Built for web-fed presses, corrugation decks, bag lines and converters running roll-to-roll production.</p>
-              <ul class="format-list">
-                <li>Available in original mill reel (roll) form straight from import stock.</li>
-                <li>Custom slitting converts larger reels into narrower widths based on your specifications.</li>
+              <p>Built for web-fed presses, corrugation decks, bag lines and converters running continuous roll-to-roll production.</p>
+              <ul class="sf-list">
+                <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Original mill reel (roll) form straight from import stock.</span></li>
+                <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Custom slitting converts larger reels into narrower widths to spec.</span></li>
               </ul>
-              <div class="format-meta">Original reel supply &amp; slitting: Mundra &amp; Libaspur</div>
+              <div class="sf-hub-row">
+                <span class="sf-hub-label">Available at:</span>
+                <span class="sf-hub-chip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Mundra, Gujarat</span>
+                <span class="sf-hub-chip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Libaspur, Delhi</span>
+              </div>
             </div>
           </article>
 
-          <article class="format-card format-card--accent">
-            <div class="format-card-media">
-              <img src="assets/img/processing-sheeting.jpg" alt="Paper reels converted into flat sheets on an industrial sheeting machine" width="1280" height="720" loading="lazy" />
-              <span class="format-badge">Custom-Cut Sheets</span>
+          <article class="sf-card sf-card--light">
+            <div class="sf-media">
+              <img src="assets/img/grades/c2s-matt.jpg" alt="Custom-cut flat paper sheets stacked neatly" width="1280" height="720" loading="lazy" />
+              <span class="sf-icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><rect x="4" y="4" width="14" height="14" rx="2"/><path d="M8 20h10a2 2 0 0 0 2-2V8"/><path d="M8 9h6M8 13h4"/></svg>
+              </span>
+              <span class="sf-format-tag">Custom-Cut Sheets</span>
             </div>
-            <div class="format-card-body">
+            <div class="sf-body">
+              <span class="sf-num" aria-hidden="true">02</span>
+              <span class="sf-eyebrow">Format 02</span>
               <h3>Sheet Form</h3>
               <p>Ideal for sheetfed offset presses, book printers, rigid box makers and carton converters needing flat stock.</p>
-              <ul class="format-list">
-                <li>Reels converted into sheets cut to your required dimensions.</li>
-                <li>Common examples include 23 &times; 36 inches and 20 &times; 30 inches; custom sizes available.</li>
-                <li>Sheet quantities determined according to your specific order requirements.</li>
+              <ul class="sf-list">
+                <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Reels converted into flat sheets cut to required dimensions.</span></li>
+                <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Quantities &amp; bundle counts determined per order requirements.</span></li>
               </ul>
-              <div class="format-meta">Sheet conversion: Libaspur, Delhi only (not at Mundra)</div>
+              <div class="sf-size-row" aria-label="Example sheet dimensions">
+                <span class="sf-size-pill">23&Prime; &times; 36&Prime;</span>
+                <span class="sf-size-pill">20&Prime; &times; 30&Prime;</span>
+                <span class="sf-size-pill sf-size-pill--custom">Custom Sizes</span>
+              </div>
+              <div class="sf-hub-row">
+                <span class="sf-hub-label">Converting:</span>
+                <span class="sf-hub-chip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Libaspur, Delhi only</span>
+                <span class="sf-hub-chip sf-hub-chip--no">Not at Mundra</span>
+              </div>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Section B: Why Choose Pravesh Paper -->
-    <section class="section section-soft" id="why-us">
-      <div class="container">
-        <div class="sl-section-center">
-          <span class="sl-pill">Why Pravesh Paper</span>
-          <h2>Supply Continuity, Without the Sourcing Complexity</h2>
-          <p>Importing paper directly takes port coordination, storage depth and converting flexibility. Our model keeps those moving parts under one roof.</p>
-        </div>
-
-        <div class="strength-grid">
-          <article class="strength-card">
-            <span class="strength-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-            </span>
-            <h3>Multi-Region Sourcing</h3>
-            <p>Diversified procurement across the USA, Europe, China, Indonesia and Australia reduces dependence on any single market or freight lane.</p>
-          </article>
-
-          <article class="strength-card">
-            <span class="strength-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M12 2 2 7l10 5 10-5-10-5z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg>
-            </span>
-            <h3>Single-Desk Grade Depth</h3>
-            <p>Our wide paper and board portfolio lets traders, presses and packaging plants consolidate buying through one accountable partner.</p>
-          </article>
-
-          <article class="strength-card">
-            <span class="strength-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/></svg>
-            </span>
-            <h3>Dual-Hub Inventory Scale</h3>
-            <p>50,000 sq. ft. each at Mundra and Libaspur gives incoming stock structured staging from port clearance to inland dispatch.</p>
-          </article>
-
-          <article class="strength-card">
-            <span class="strength-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.12 15.88M14.47 14.48 20 20M8.12 8.12 12 12"/></svg>
-            </span>
-            <h3>In-House Format Conversion</h3>
-            <p>Match jumbo reels to downstream press widths and sheet sizes through slitting, sheeting, protective packing and rewinding.</p>
-          </article>
-
-          <article class="strength-card">
-            <span class="strength-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
-            </span>
-            <h3>Flexible Dispatch Routing</h3>
-            <p>Take direct supply straight from Mundra Port for FTL orders, or route stock via Libaspur, Delhi for converted regional deliveries.</p>
-          </article>
-
-          <article class="strength-card">
-            <span class="strength-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
-            </span>
-            <h3>Trade-Market Grounding</h3>
-            <p>Based in Delhi&rsquo;s Chawri Bazar paper trade centre, our team speaks the language of GSM specs, reel widths and B2B order schedules.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Section C: Global Sourcing Network (Redesigned Accurate Map + Accessible List) -->
-    <section class="section section-white" id="global-network">
+    <!-- Section C: Global Sourcing Network (Clean Accurate Map — No Duplicate Card List) -->
+    <section class="section section-soft" id="global-network">
       <div class="container">
         <div class="sl-section-center">
           <span class="sl-pill">Global Sourcing Network</span>
@@ -482,175 +489,180 @@
           </div>
         </div>
 
-        <!-- Accessible Location Summary Grid -->
-        <div class="tm-location-grid" aria-label="Sourcing regions and import hub list">
-          <div class="tm-loc-card"><strong>USA</strong><span>Sourcing Region</span></div>
-          <div class="tm-loc-card"><strong>Europe</strong><span>Sourcing Region</span></div>
-          <div class="tm-loc-card"><strong>China</strong><span>Sourcing Region</span></div>
-          <div class="tm-loc-card"><strong>Indonesia</strong><span>Sourcing Region</span></div>
-          <div class="tm-loc-card"><strong>Australia</strong><span>Sourcing Region</span></div>
-          <div class="tm-loc-card tm-loc-card--hub"><strong>Mundra Port, India</strong><span>Exclusive Import Hub</span></div>
-        </div>
       </div>
     </section>
 
-    <!-- Section D: Warehousing & Infrastructure -->
-    <section class="section section-soft" id="infrastructure">
+    <!-- Section D: Warehousing & Infrastructure (Architectural Split Rows + 50/50 Capacity Meter) -->
+    <section class="section section-white" id="infrastructure">
       <div class="container">
         <div class="section-head">
           <div>
             <span class="sl-pill">Warehousing &amp; Infrastructure</span>
             <h2>Port Proximity Meets Inland Converting Readiness</h2>
-            <p>Each facility holds a distinct operational role &mdash; original reel supply and slitting at Mundra, and full converting and packaging at Libaspur, Delhi.</p>
+            <p>Each facility holds a distinct operational role &mdash; coastal import arrival and slitting at Mundra, and full converting and packaging at Libaspur, Delhi.</p>
           </div>
         </div>
 
-        <div class="hub-grid">
-          <article class="hub-photo-card">
-            <div class="hub-photo-media">
-              <img src="assets/img/hero-kraft-reels.jpg" alt="Original paper reels handled at Mundra Gujarat warehouse" width="900" height="360" loading="lazy" />
-              <span class="hub-area-pill">50,000 sq. ft.</span>
+        <!-- 50/50 Visual Capacity Meter -->
+        <div class="wh-meter-card" role="region" aria-label="Combined warehouse area breakdown">
+          <div class="wh-meter-total">
+            <strong>100,000 <span>sq. ft.</span></strong>
+            <small>Combined Warehouse Footprint</small>
+          </div>
+          <div class="wh-meter-track-wrap">
+            <div class="wh-meter-bar" aria-hidden="true">
+              <div class="wh-meter-seg wh-meter-seg--mundra"></div>
+              <div class="wh-meter-seg wh-meter-seg--libaspur"></div>
             </div>
-            <div class="hub-photo-body">
-              <span class="hub-tag">Exclusive Import Port &bull; Reels &amp; Slitting</span>
-              <h3>Mundra, Gujarat</h3>
-              <p>Our exclusive coastal entry and staging facility. All imported consignments land here for port clearance, original reel supply, roll-to-roll slitting to required widths, and direct dispatch to customers or onward transfer to Delhi.</p>
-              <div class="cap-pills">
-                <span class="cap-pill">Original reel supply</span>
-                <span class="cap-pill">Slitting available</span>
-                <span class="cap-pill">Direct customer dispatch</span>
-                <span class="cap-pill cap-pill-no">Sheeting not available</span>
-              </div>
-              <div class="hub-meta-note">Confirmed processing at Mundra: Slitting only. Sheeting, rewinding and packaging are not available at Mundra.</div>
+            <div class="wh-meter-legend">
+              <span><i class="wh-dot wh-dot--mundra"></i><strong>Mundra, Gujarat</strong> &mdash; 50,000 sq. ft. (50%)</span>
+              <span><i class="wh-dot wh-dot--libaspur"></i><strong>Libaspur, Delhi</strong> &mdash; 50,000 sq. ft. (50%)</span>
             </div>
-          </article>
-
-          <article class="hub-photo-card">
-            <div class="hub-photo-media">
-              <img src="assets/img/warehouse-modern.jpg" alt="Modern paper warehouse and converting facility at Libaspur Delhi" width="1200" height="900" loading="lazy" />
-              <span class="hub-area-pill">50,000 sq. ft.</span>
-            </div>
-            <div class="hub-photo-body">
-              <span class="hub-tag">Converting &amp; Distribution Hub</span>
-              <h3>Libaspur, Delhi</h3>
-              <p>Our full-service North India converting and distribution centre stocked via Mundra Port (no direct imports) &mdash; equipped to convert reels into sheets according to customer specifications, with slitting, sheeting, rewinding and packaging.</p>
-              <div class="cap-pills">
-                <span class="cap-pill">Slitting</span>
-                <span class="cap-pill">Sheeting</span>
-                <span class="cap-pill">Rewinding</span>
-                <span class="cap-pill">Packaging</span>
-                <span class="cap-pill cap-pill-no">No direct imports (via Mundra)</span>
-              </div>
-              <div class="hub-meta-note">Full reel-to-sheet conversion, custom sheet bundling and protective packaging supporting buyers across India.</div>
-            </div>
-          </article>
+          </div>
         </div>
 
-        <div class="hub-summary-bar">
-          <strong>Combined Warehouse Area: 100,000 sq. ft.</strong>
-          <span>Mundra, Gujarat (50,000 sq. ft.) + Libaspur, Delhi (50,000 sq. ft.)</span>
+        <!-- Alternating Architectural Hub Rows -->
+        <div class="wh-rows">
+          <article class="wh-row">
+            <div class="wh-row-media">
+              <img src="assets/img/packaging-reels.jpg" alt="Staged paper jumbo reels at Mundra Gujarat warehouse" width="1280" height="720" loading="lazy" />
+              <span class="wh-role-badge">Exclusive Import Port</span>
+              <span class="wh-sqft-tag">50,000 sq. ft.</span>
+            </div>
+            <div class="wh-row-body">
+              <div class="wh-row-head">
+                <span class="wh-step-code">HUB A &bull; GUJARAT</span>
+                <h3>Mundra, Gujarat</h3>
+                <p>Coastal entry and staging facility. All international shipments arrive here for clearance, original reel supply, roll-to-roll slitting and direct customer dispatch or transfer to Delhi.</p>
+              </div>
+              <div class="wh-matrix" role="list" aria-label="Mundra warehouse capabilities">
+                <div class="wh-mat-item wh-mat-yes" role="listitem"><span>Original Reel Supply</span><strong>Available</strong></div>
+                <div class="wh-mat-item wh-mat-yes" role="listitem"><span>Slitting</span><strong>Available</strong></div>
+                <div class="wh-mat-item wh-mat-yes" role="listitem"><span>Direct Customer Dispatch</span><strong>Available</strong></div>
+                <div class="wh-mat-item wh-mat-no" role="listitem"><span>Sheeting / Rewinding / Packing</span><strong>Not at Mundra</strong></div>
+              </div>
+            </div>
+          </article>
+
+          <div class="wh-corridor" aria-hidden="true">
+            <span class="wh-corridor-line"></span>
+            <span class="wh-corridor-pill">
+              <svg viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 5 7 7-7 7"/></svg>
+              Mundra Port Clearance &rarr; Direct Dispatch or Onward Transfer to Libaspur, Delhi
+            </span>
+            <span class="wh-corridor-line"></span>
+          </div>
+
+          <article class="wh-row wh-row--reverse">
+            <div class="wh-row-media">
+              <img src="assets/img/warehouse-modern.jpg" alt="Modern paper warehouse and converting hub at Libaspur Delhi" width="1200" height="900" loading="lazy" />
+              <span class="wh-role-badge wh-role-badge--blue">Converting Hub</span>
+              <span class="wh-sqft-tag">50,000 sq. ft.</span>
+            </div>
+            <div class="wh-row-body">
+              <div class="wh-row-head">
+                <span class="wh-step-code">HUB B &bull; DELHI NCR</span>
+                <h3>Libaspur, Delhi</h3>
+                <p>Full-service North India converting and distribution centre stocked via Mundra Port (no direct imports). Converts reels into customer-specified sheets with complete packing support.</p>
+              </div>
+              <div class="wh-matrix" role="list" aria-label="Libaspur warehouse capabilities">
+                <div class="wh-mat-item wh-mat-yes" role="listitem"><span>Slitting</span><strong>Available</strong></div>
+                <div class="wh-mat-item wh-mat-yes" role="listitem"><span>Sheeting (Custom Sizes)</span><strong>Available</strong></div>
+                <div class="wh-mat-item wh-mat-yes" role="listitem"><span>Rewinding</span><strong>Available</strong></div>
+                <div class="wh-mat-item wh-mat-yes" role="listitem"><span>Protective Packaging</span><strong>Available</strong></div>
+              </div>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- Section E: Processing Capabilities -->
-    <section class="section section-white" id="capabilities">
+    <!-- Section E: Unified Processing & Packaging (Unique Dark Interactive Tabbed Stage + Packaging Strip) -->
+    <section class="section section-soft" id="capabilities">
       <div class="container">
         <div class="sl-section-center">
-          <span class="sl-pill">Processing Capabilities</span>
-          <h2>From Jumbo Reels to Custom-Cut Formats</h2>
-          <p>Match imported stock to your press widths, sheet dimensions and bundle counts. Each capability clearly notes its confirmed warehouse location.</p>
+          <span class="sl-pill">Processing &amp; Packaging</span>
+          <h2>Converting Precision &amp; Protective Dispatch Packing</h2>
+          <p>Switch between our converting operations below, prepared with transit-ready wrapping and custom sheet bundling.</p>
         </div>
 
-        <div class="cap-grid-4">
-          <article class="cap-card">
-            <div class="cap-card-img">
-              <img src="assets/img/processing-slitter.jpg" alt="Precision jumbo paper reel slitting machine" width="1280" height="720" loading="lazy" />
+        <div class="cp-stage">
+          <div class="cp-tabs" role="tablist" aria-label="Converting operations">
+            <button type="button" class="cp-tab active" role="tab" aria-selected="true" aria-controls="cpPanel" data-cap-tab
+              data-num="01"
+              data-title="Slitting"
+              data-desc="Converting larger imported paper reels into narrower roll widths matched accurately to your press, label line or corrugation deck."
+              data-out="Output: Narrower Slit Reels"
+              data-hub="Mundra &amp; Libaspur"
+              data-img="assets/img/processing-slitter.jpg"
+              data-alt="Precision jumbo paper reel slitting machine">
+              <span>01</span>Slitting
+            </button>
+            <button type="button" class="cp-tab" role="tab" aria-selected="false" aria-controls="cpPanel" data-cap-tab
+              data-num="02"
+              data-title="Sheeting"
+              data-desc="Converting paper reels into individual flat sheets cut accurately to specified dimensions for sheetfed printing and carton production."
+              data-out="Output: Custom-Cut Flat Sheets"
+              data-hub="Libaspur, Delhi only"
+              data-img="assets/img/processing-sheeting.jpg"
+              data-alt="Industrial reel-to-sheet paper sheeting machine">
+              <span>02</span>Sheeting
+            </button>
+            <button type="button" class="cp-tab" role="tab" aria-selected="false" aria-controls="cpPanel" data-cap-tab
+              data-num="03"
+              data-title="Rewinding"
+              data-desc="Controlled rewinding for clean roll edges, even winding tension and consistent diameters so downstream feeding runs smoothly."
+              data-out="Output: Rewound Machine-Ready Rolls"
+              data-hub="Libaspur, Delhi only"
+              data-img="assets/img/processing-rewinding.jpg"
+              data-alt="Industrial paper reel rewinding machine inside converting warehouse">
+              <span>03</span>Rewinding
+            </button>
+          </div>
+
+          <div id="cpPanel" class="cp-panel" role="tabpanel">
+            <div class="cp-media">
+              <img id="cpStageImg" src="assets/img/processing-slitter.jpg" alt="Precision jumbo paper reel slitting machine" width="1280" height="720" loading="lazy" />
+              <span id="cpStageNum" class="cp-stage-num" aria-hidden="true">01</span>
             </div>
-            <div class="cap-card-body">
-              <h3>Slitting</h3>
-              <p>Converting larger paper reels into narrower reels according to customer-specified widths for converting and print lines.</p>
-              <span class="cap-loc-tag">Mundra &amp; Libaspur</span>
+            <div class="cp-info">
+              <span class="cp-kicker">Converting Operation</span>
+              <h3 id="cpStageTitle">Slitting</h3>
+              <p id="cpStageDesc">Converting larger imported paper reels into narrower roll widths matched accurately to your press, label line or corrugation deck.</p>
+              <div class="cp-meta-stack">
+                <span id="cpStageOut" class="cp-meta-pill">Output: Narrower Slit Reels</span>
+                <span id="cpStageHub" class="cp-meta-pill cp-meta-pill--hub">Mundra &amp; Libaspur</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="cp-pack-strip">
+          <article class="cp-pack-tile">
+            <div class="cp-pack-thumb">
+              <img src="assets/img/processing-packaging.jpg" alt="Protective wrapping and corner guards on dispatch pallets" width="1280" height="720" loading="lazy" />
+            </div>
+            <div class="cp-pack-body">
+              <span class="cp-pack-tag">Transit Protection</span>
+              <h3>Protective Reel &amp; Pallet Packaging</h3>
+              <ul>
+                <li>Protective wrapping and edge protection for reels</li>
+                <li>Corner guards and stretch wrap tailored to order</li>
+              </ul>
             </div>
           </article>
 
-          <article class="cap-card">
-            <div class="cap-card-img">
-              <img src="assets/img/processing-sheeting.jpg" alt="Industrial reel-to-sheet paper sheeting machine" width="1280" height="720" loading="lazy" />
-            </div>
-            <div class="cap-card-body">
-              <h3>Sheeting</h3>
-              <p>Converting paper reels into individual flat sheets of specified dimensions (e.g., 23 &times; 36 in or 20 &times; 30 in).</p>
-              <span class="cap-loc-tag">Libaspur, Delhi only</span>
-            </div>
-          </article>
-
-          <article class="cap-card">
-            <div class="cap-card-img">
-              <img src="assets/img/warehouse-modern.jpg" alt="Paper rolls prepared for rewinding at Libaspur warehouse" width="1200" height="900" loading="lazy" />
-            </div>
-            <div class="cap-card-body">
-              <h3>Rewinding</h3>
-              <p>Controlled rewinding for consistent roll diameters and clean edges so downstream feeding runs smoothly.</p>
-              <span class="cap-loc-tag">Libaspur, Delhi only</span>
-            </div>
-          </article>
-
-          <article class="cap-card">
-            <div class="cap-card-img">
+          <article class="cp-pack-tile">
+            <div class="cp-pack-thumb">
               <img src="assets/img/packaging-sheet-bundles.jpg" alt="Neatly arranged custom paper sheet bundles on pallets" width="1280" height="720" loading="lazy" />
             </div>
-            <div class="cap-card-body">
+            <div class="cp-pack-body">
+              <span class="cp-pack-tag">Libaspur, Delhi only</span>
               <h3>Custom Sheet Bundling</h3>
-              <p>Sheets arranged into bundles per customer order &mdash; for example, 500 sheets per bundle. Bundle count and size vary by order.</p>
-              <span class="cap-loc-tag">Libaspur, Delhi only</span>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Section E2: Premium Packaging & Dispatch -->
-    <section class="section section-soft" id="packaging">
-      <div class="container">
-        <div class="sl-section-center">
-          <span class="sl-pill">Packaging &amp; Dispatch</span>
-          <h2>Protective Packaging Built for Safe Transit</h2>
-          <p>Paper reels and converted sheets are prepared according to customer requirements to help protect material during handling and transportation.</p>
-        </div>
-
-        <div class="pack-grid">
-          <article class="pack-card">
-            <div class="pack-card-media">
-              <img src="assets/img/packaging-reels.jpg" alt="Paper jumbo reels wrapped with protective kraft paper and edge guards" width="1280" height="720" loading="lazy" />
-              <span class="format-badge">Reel Protection</span>
-            </div>
-            <div class="pack-card-body">
-              <h3>Protective Reel Packaging</h3>
-              <p>Original and slit paper reels are prepared for transit to guard against moisture exposure, surface scuffing and core or edge knocks.</p>
-              <ul class="format-list">
-                <li>Appropriate protective wrapping for roll exteriors.</li>
-                <li>Dedicated edge protection to help prevent transport damage.</li>
-                <li>Prepared for direct loading or onward regional dispatch.</li>
+              <ul>
+                <li>Sheets arranged neatly into bundles per order</li>
+                <li>Flexible count (e.g., 500 sheets &mdash; not fixed)</li>
               </ul>
-              <div class="format-meta">Handled according to customer dispatch requirements</div>
-            </div>
-          </article>
-
-          <article class="pack-card pack-card--accent">
-            <div class="pack-card-media">
-              <img src="assets/img/processing-packaging.jpg" alt="Palletized paper sheets with protective wrap and corner guards" width="1280" height="720" loading="lazy" />
-              <span class="format-badge">Sheet Bundling &amp; Wrapping</span>
-            </div>
-            <div class="pack-card-body">
-              <h3>Custom Sheet Bundling &amp; Palletizing</h3>
-              <p>Converted sheets leave our Libaspur converting hub neatly stacked and protected so stock arrives flat and press-ready.</p>
-              <ul class="format-list">
-                <li>Sheets supplied in properly arranged bundles tailored to order quantity.</li>
-                <li>Flexible bundle counts (for example, 500 sheets where requested &mdash; not fixed across all orders).</li>
-                <li>Protective outer wrapping and corner protection for safer handling and transit.</li>
-              </ul>
-              <div class="format-meta">Sheet bundling &amp; packing: Libaspur, Delhi</div>
             </div>
           </article>
         </div>
@@ -670,7 +682,7 @@
         <div class="industry-stack">
           <article class="industry-row-card">
             <div class="industry-row-media">
-              <img src="assets/img/grades/woodfree-c2s.jpg" alt="Commercial printing and publishing papers" width="400" height="240" loading="lazy" />
+              <img src="assets/img/grades/lwc.jpg" alt="Commercial printing and publishing papers" width="400" height="240" loading="lazy" />
             </div>
             <div class="industry-row-body">
               <h3>Commercial Printing &amp; Publishing</h3>
@@ -722,17 +734,6 @@
               <p>Dedicated medical paper grades supporting sterilization pouches, protective medical wraps and healthcare packaging converters requiring clean, consistent converting performance.</p>
             </div>
           </article>
-
-          <article class="industry-row-card">
-            <div class="industry-row-media">
-              <img src="assets/img/grades/decor-paper.jpg" alt="Decor laminate and tracing papers" width="400" height="240" loading="lazy" />
-            </div>
-            <div class="industry-row-body">
-              <h3>Interiors, Laminates &amp; Drafting</h3>
-              <span class="ind-card-rule" aria-hidden="true"></span>
-              <p>Specialty base substrates serving interior panel, furniture and decorative laminate press lines alongside translucent tracing papers for architectural drafting and design overlays.</p>
-            </div>
-          </article>
         </div>
       </div>
     </section>
@@ -753,7 +754,7 @@
             </span>
             <span class="flow-num">Step 01</span>
             <h3>Global Sourcing</h3>
-            <p>USA, Europe, China, Indonesia &amp; Australia</p>
+            <p>Five overseas supply markets</p>
           </div>
 
           <div class="flow-step">
@@ -761,8 +762,8 @@
               <svg viewBox="0 0 24 24"><path d="M2 21c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M19.38 20A11.6 11.6 0 0 0 21 14l-9-4-9 4c0 2.9.94 5.34 2.81 7.76"/><path d="M12 10V4M9 4h6"/></svg>
             </span>
             <span class="flow-num">Step 02</span>
-            <h3>Import &amp; Port Handling</h3>
-            <p>All imports land at Mundra Port</p>
+            <h3>Import &amp; Clearance</h3>
+            <p>Port handling at Mundra</p>
           </div>
 
           <div class="flow-step">
@@ -771,7 +772,7 @@
             </span>
             <span class="flow-num">Step 03</span>
             <h3>Warehousing</h3>
-            <p>Mundra &amp; Libaspur (100,000 sq. ft. total)</p>
+            <p>Coastal &amp; NCR staging hubs</p>
           </div>
 
           <div class="flow-step">
@@ -780,7 +781,7 @@
             </span>
             <span class="flow-num">Step 04</span>
             <h3>Processing</h3>
-            <p>Slitting (Mundra/Libaspur); sheeting &amp; rewinding (Libaspur)</p>
+            <p>As per hub capability</p>
           </div>
 
           <div class="flow-step">
@@ -789,7 +790,7 @@
             </span>
             <span class="flow-num">Step 05</span>
             <h3>Order Preparation</h3>
-            <p>Protective reel wrapping or custom sheet bundles</p>
+            <p>Wrapped reels or bundles</p>
           </div>
 
           <div class="flow-step">
@@ -798,7 +799,7 @@
             </span>
             <span class="flow-num">Step 06</span>
             <h3>Dispatch &amp; Delivery</h3>
-            <p>Direct from Mundra or via Libaspur, Delhi</p>
+            <p>Direct or via Delhi hub</p>
           </div>
         </div>
       </div>
@@ -810,9 +811,9 @@
       <div class="container sl-stats-grid">
         <div class="sl-stat-card">
           <span class="sl-stat-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24"><path d="M12 2 2 7l10 5 10-5-10-5z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg>
+            <svg viewBox="0 0 24 24"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
           </span>
-          <div><strong>3</strong><span>Core Product Categories</span></div>
+          <div><strong style="font-size:23px;">Pan-India</strong><span>Direct &amp; Hub Dispatch</span></div>
         </div>
         <div class="sl-stat-card">
           <span class="sl-stat-icon" aria-hidden="true">
@@ -835,109 +836,71 @@
       </div>
     </section>
 
-    <!-- Featured Interactive Catalog Preview (Single Request Quote CTA per Card) -->
-    <section class="section section-white" id="catalog">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <span class="sl-pill">Browse &amp; Filter</span>
-            <h2>Explore Core Paper &amp; Board Grades</h2>
-            <p>Search by grade name, abbreviation or application. Open any card for verified details or to request a quotation.</p>
-          </div>
-          <a class="btn btn-blue btn-sm" href="products.html">View Full Catalog</a>
-        </div>
-
-        <div class="catalog-layout">
-          <aside class="catalog-sidebar" aria-label="Filter paper grades">
-            <h3 class="sidebar-title">Filter by Category</h3>
-            <div class="filter-btn-group">
-              <button type="button" class="filter-btn active" data-filter-cat="All" aria-pressed="true">
-                <span>All grades</span>
-              </button>
-              <button type="button" class="filter-btn" data-filter-cat="Printing" aria-pressed="false">
-                <span>Printing &amp; writing</span>
-              </button>
-              <button type="button" class="filter-btn" data-filter-cat="Packaging" aria-pressed="false">
-                <span>Packaging &amp; kraft</span>
-              </button>
-              <button type="button" class="filter-btn" data-filter-cat="Specialty" aria-pressed="false">
-                <span>Specialty &amp; industrial</span>
-              </button>
-            </div>
-
-            <label class="sr-only" for="catalogSearch">Filter grades by keyword</label>
-            <input id="catalogSearch" class="sidebar-search" type="search" placeholder="Search SBS, C2S, KLB..." />
-
-            <p class="sidebar-note">
-              Sourced from USA, Europe, China, Indonesia &amp; Australia. Specifications confirmed on enquiry.
-            </p>
-          </aside>
-
-          <div>
-            <div class="grade-toolbar">
-              <span id="catalogCount">Featured paper &amp; board grades</span>
-            </div>
-            <div id="catalogGrid" class="grade-grid" data-mode="featured"></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Section J: FAQs (Confirmed Information Only) -->
-    <section class="section section-soft" id="faqs">
+    <!-- Section J: Concise Buyer FAQs (Non-Repetitive Confirmed Details) -->
+    <section class="section section-white" id="faqs">
       <div class="container">
         <div class="sl-section-center">
           <span class="sl-pill">Buyer FAQs</span>
           <h2>Straight Answers Before You Enquire</h2>
-          <p>Key details on product scope, hub operations, converting and import flow.</p>
+          <p>Quick answers on specifications, enquiry process and flexible orders.</p>
         </div>
 
         <div class="faq-list">
           <details class="faq-item">
-            <summary>What paper and board grades do you supply?</summary>
-            <div class="faq-answer">We supply imported paper and board grades across three categories: Printing &amp; Writing, Packaging &amp; Kraft, and Specialty &amp; Industrial. Use the Products page or the header search bar to locate specific grades and trade abbreviations such as SBS, C2S, KLB, CCK or OGR.</div>
-          </details>
-
-          <details class="faq-item">
             <summary>How do I check available GSM ranges and sheet sizes?</summary>
-            <div class="faq-answer">Available GSM options, reel widths and cut-sheet sizes vary by lot and sourcing shipment. Click Request Quote on any grade and share your target dimensions so our desk can confirm current availability accurately.</div>
+            <div class="faq-answer">Available GSM options, reel widths and cut-sheet sizes vary by lot and shipment. Click Request Quote on any grade and share your target dimensions so our desk can confirm current availability accurately.</div>
           </details>
 
           <details class="faq-item">
-            <summary>Can I order in original reels, slit reels or cut sheets?</summary>
-            <div class="faq-answer">Yes. We supply paper in original mill reel (roll) form, custom-slit narrower reels, and converted sheet form cut to your required dimensions (common examples include 23 &times; 36 inches and 20 &times; 30 inches). Sheet quantities and bundle sizes &mdash; for example, 500 sheets per bundle &mdash; are arranged according to your order requirements.</div>
+            <summary>Are sheet orders fixed at 500 sheets per bundle?</summary>
+            <div class="faq-answer">No. 500 sheets is only an example. Sheet dimensions, quantities and bundle counts are arranged according to each customer&rsquo;s order requirements.</div>
           </details>
 
           <details class="faq-item">
-            <summary>Where are your warehouses located?</summary>
-            <div class="faq-answer">We operate 100,000 sq. ft. of combined warehousing across two hubs: 50,000 sq. ft. in Mundra, Gujarat and 50,000 sq. ft. in Libaspur, Delhi. Our registered trade office is in Chawri Bazar, Delhi &ndash; 110006.</div>
+            <summary>Can sheet conversion be done at Mundra?</summary>
+            <div class="faq-answer">No. Mundra handles original reel supply and slitting only. Sheet conversion, rewinding, custom bundling and protective packing take place at our Libaspur, Delhi hub.</div>
           </details>
 
           <details class="faq-item">
-            <summary>Which converting services are available at each hub?</summary>
-            <div class="faq-answer">Mundra, Gujarat supplies paper in original reel form and offers roll-to-roll slitting only &mdash; sheeting is not available at Mundra. Libaspur, Delhi handles full converting and packing: slitting, sheeting (reel-to-sheet conversion to customer specifications), rewinding, custom sheet bundling and protective packaging.</div>
+            <summary>How do I calculate approximate sheet weight before ordering?</summary>
+            <div class="faq-answer">Use our free <a href="calculator.html" style="color:var(--color-logo-blue);font-weight:600;text-decoration:underline;">Paper Weight &amp; Sheet Calculator</a> to convert between order weight (kg) and estimated sheet count using GSM and inches/mm/cm/metres.</div>
           </details>
 
           <details class="faq-item">
-            <summary>How are paper reels and sheets packed for dispatch?</summary>
-            <div class="faq-answer">Reels receive appropriate protective wrapping and edge protection to help prevent handling and transit damage. Converted sheets are supplied in neatly arranged bundles (with custom bundle counts depending on your order, such as 500 sheets where specified) and prepared according to customer requirements.</div>
+            <summary>What is the difference between original reels and slit reels?</summary>
+            <div class="faq-answer">Original reels are supplied in imported mill roll form. Slit reels are converted from larger paper reels into narrower widths according to your machine specifications &mdash; available at both Mundra and Libaspur.</div>
           </details>
 
           <details class="faq-item">
-            <summary>Where are your imports sourced and cleared?</summary>
-            <div class="faq-answer">We source from five international regions &mdash; USA, Europe, China, Indonesia and Australia. Every imported consignment lands exclusively at Mundra Port, Gujarat, then dispatches directly to buyers or moves to Libaspur, Delhi.</div>
+            <summary>Do you offer direct dispatch from Mundra Port to customers?</summary>
+            <div class="faq-answer">Yes. Depending on order requirements, stock imported and cleared at Mundra Port can be dispatched directly to customers or moved onward to our Libaspur, Delhi converting hub.</div>
+          </details>
+
+          <details class="faq-item">
+            <summary>What common sheet sizes do you convert?</summary>
+            <div class="faq-answer">At Libaspur, Delhi, reels are cut into sheets according to customer-required dimensions. Common examples include 23 &times; 36 inches and 20 &times; 30 inches, alongside custom sizes based on your order.</div>
+          </details>
+
+          <details class="faq-item">
+            <summary>How are reels and sheets protected during transportation?</summary>
+            <div class="faq-answer">Paper reels receive appropriate protective wrapping and edge protection. Converted sheets are packed in properly arranged bundles tailored to order requirements to help protect material during handling and transit.</div>
           </details>
 
           <details class="faq-item">
             <summary>How do I place a product enquiry?</summary>
-            <div class="faq-answer">Find your required grade using the search bar or catalog, review its application page, and click Request Quote. Share the grade, GSM or size, approximate tonnage and delivery city for a prompt response from our Delhi desk.</div>
+            <div class="faq-answer">Search or browse for your required grade, click Request Quote, and share the grade name, preferred format, GSM or size, approximate tonnage and delivery city for a prompt reply from our Delhi desk.</div>
+          </details>
+
+          <details class="faq-item">
+            <summary>What details should I share for a faster quotation?</summary>
+            <div class="faq-answer">Include the grade name (or trade term such as Chromo, Chapati Wrapper, FBB, SBS, LWC or MG Bleached Kraft), preferred format (original reel, slit reel or sheet), target GSM/size, approximate quantity and delivery city. You can also mention prime or stocklot preference.</div>
           </details>
         </div>
       </div>
     </section>
 
     <!-- Section K: Contact & Enquiry -->
-    <section class="section section-white" id="contact">
+    <section class="section section-soft" id="contact">
       <div class="container">
         <div class="sl-section-center">
           <span class="sl-pill">Direct Enquiry</span>
@@ -1091,7 +1054,6 @@
   <div class="footer-bottom">
     <div class="container footer-bottom-in">
       <span>&copy; <span class="js-year">2026</span> Pravesh Paper Pvt. Ltd. All rights reserved.</span>
-      <span>Hubs: Mundra, Gujarat &amp; Libaspur, Delhi</span>
     </div>
   </div>
 

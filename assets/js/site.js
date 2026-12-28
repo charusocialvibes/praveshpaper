@@ -820,4 +820,33 @@ window.PP_GRADES = [
       stackCards[idx].style.setProperty("--stack-dim", s.curDim.toFixed(4));
     });
   }
+  /* 11. Interactive Converting Stage Tabs (Processing & Packaging) */
+  var cpTabs = document.querySelectorAll("[data-cap-tab]");
+  var cpImg = document.getElementById("cpStageImg");
+  var cpNum = document.getElementById("cpStageNum");
+  var cpTitle = document.getElementById("cpStageTitle");
+  var cpDesc = document.getElementById("cpStageDesc");
+  var cpOut = document.getElementById("cpStageOut");
+  var cpHub = document.getElementById("cpStageHub");
+  if (cpTabs.length && cpImg) {
+    cpTabs.forEach(function (tab) {
+      tab.addEventListener("click", function () {
+        cpTabs.forEach(function (t) {
+          t.classList.remove("active");
+          t.setAttribute("aria-selected", "false");
+        });
+        tab.classList.add("active");
+        tab.setAttribute("aria-selected", "true");
+        var imgSrc = tab.getAttribute("data-img");
+        cpImg.src = imgSrc;
+        cpImg.alt = tab.getAttribute("data-alt") || "";
+        cpImg.style.objectFit = "cover";
+        if (cpNum) cpNum.textContent = tab.getAttribute("data-num") || "";
+        if (cpTitle) cpTitle.textContent = tab.getAttribute("data-title") || "";
+        if (cpDesc) cpDesc.textContent = tab.getAttribute("data-desc") || "";
+        if (cpOut) cpOut.textContent = tab.getAttribute("data-out") || "";
+        if (cpHub) cpHub.textContent = tab.getAttribute("data-hub") || "";
+      });
+    });
+  }
 })();
