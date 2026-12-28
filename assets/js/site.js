@@ -27,12 +27,12 @@ window.PP_GRADES = [
   { id: 34, name: "Chapati Wrapper Paper", cat: "Specialty", aliases: "chapati roti food wrap moisture oil resistant", img: "assets/img/grades/chapati-wrapper.jpg", apps: "Food-grade chapati/roti wrapping, oil & moisture-resistant wrap" },
   { id: 13, name: "SBS Board / FBB", cat: "Packaging", aliases: "SBS FBB solid bleached sulphate folding box board ivory", img: "assets/img/grades/sbs.jpg", apps: "Pharma, cosmetics, FMCG & luxury cartons" },
   { id: 6, name: "LWC Paper", cat: "Printing", aliases: "lightweight coated LWC magazine catalog", img: "assets/img/grades/lwc.jpg", apps: "Magazines, catalogs, retail inserts" },
-  { id: 17, name: "MG Bleached Kraft", cat: "Packaging", aliases: "MG machine glazed bleached white kraft wrap", img: "assets/img/grades/bleached-kraft.jpg", apps: "Food wraps, pharmacy pouches, retail bags" },
+  { id: 17, name: "MG Bleached Kraft", cat: "Packaging", aliases: "MG machine glazed bleached white kraft wrap", img: "assets/img/grades/mg-bleached-kraft.jpg", apps: "Food wraps, pharmacy pouches, retail bags" },
 
   /* Printing & Writing */
   { id: 2, name: "C2S Gloss", cat: "Printing", aliases: "woodfree coated 2 side gloss art paper", img: "assets/img/grades/woodfree-c2s.jpg", apps: "Brochures, catalogs, magazines, commercial print" },
   { id: 3, name: "C2S Matt", cat: "Printing", aliases: "woodfree coated 2 side matt matte art paper", img: "assets/img/grades/c2s-matt.jpg", apps: "Annual reports, luxury catalogs, corporate print" },
-  { id: 4, name: "Art Paper", cat: "Printing", aliases: "art paper gloss matt coated printing", img: "assets/img/grades/woodfree-c2s.jpg", apps: "High-definition offset print, brochures, books" },
+  { id: 4, name: "Art Paper", cat: "Printing", aliases: "art paper gloss matt coated printing", img: "assets/img/grades/art-paper.jpg", apps: "High-definition offset print, brochures, books" },
   { id: 5, name: "Cast Coated Hi-Gloss (Mirror Coat)", cat: "Printing", aliases: "mirror coat cast coated hi-gloss luxury label", img: "assets/img/grades/cast-coated.jpg", apps: "Premium labels, invitations, luxury print" },
   { id: 7, name: "Glaze Paper (SCA)", cat: "Printing", aliases: "SCA super calendared glaze paper flyers", img: "assets/img/grades/super-calendared.jpg", apps: "High-volume catalogs, flyers, retail print" },
   { id: 8, name: "Newsprint Paper", cat: "Printing", aliases: "newsprint newspaper flyer bulk publishing", img: "assets/img/grades/newsprint.jpg", apps: "Newspapers, flyers, bulk publishing" },
@@ -46,7 +46,7 @@ window.PP_GRADES = [
   { id: 15, name: "Cup Stock", cat: "Packaging", aliases: "cup stock paper cup QSR board", img: "assets/img/grades/cup-stock.jpg", apps: "Paper cups, QSR beverage & food containers" },
   { id: 16, name: "PE Coated Board", cat: "Packaging", aliases: "PE poly coated moisture barrier food board", img: "assets/img/grades/pe-coated-board.jpg", apps: "Moisture-barrier food packaging, cups, trays" },
   { id: 18, name: "Bleached Kraft Paper", cat: "Packaging", aliases: "bleached white kraft paper carry bag", img: "assets/img/grades/bleached-kraft.jpg", apps: "Carry bags, food wraps, retail packaging" },
-  { id: 19, name: "Natural Bag Kraft", cat: "Packaging", aliases: "natural brown bag kraft shopping mailer e-commerce", img: "assets/img/grades/sack-kraft.jpg", apps: "Carry bags, e-commerce mailers, food takeaway bags" },
+  { id: 19, name: "Natural Bag Kraft", cat: "Packaging", aliases: "natural brown bag kraft shopping mailer e-commerce", img: "assets/img/grades/natural-bag-kraft.jpg", apps: "Carry bags, e-commerce mailers, food takeaway bags" },
   { id: 20, name: "Sack Kraft", cat: "Packaging", aliases: "sack kraft cement agro heavy duty bag", img: "assets/img/grades/sack-kraft.jpg", apps: "Industrial sacks, cement & agro bags, mailers" },
   { id: 21, name: "Kraft Liner Board (KLB)", cat: "Packaging", aliases: "KLB kraft liner corrugated box shipping", img: "assets/img/grades/kraft-liner-board.jpg", apps: "Corrugated boxes, export shipping cartons" },
   { id: 22, name: "White Top Kraft Liner (WTL)", cat: "Packaging", aliases: "WTL white top kraft liner display box", img: "assets/img/grades/white-top-liner.jpg", apps: "Printed corrugated display & e-commerce boxes" },
@@ -54,9 +54,9 @@ window.PP_GRADES = [
   { id: 24, name: "Fluting (Medium)", cat: "Packaging", aliases: "fluting medium corrugating inner box", img: "assets/img/grades/fluting-medium.jpg", apps: "Inner corrugated box medium" },
 
   /* Specialty & Industrial */
-  { id: 25, name: "Release Base Paper (CCK)", cat: "Specialty", aliases: "CCK clay coated kraft release base liner", img: "assets/img/grades/release-liners.jpg", apps: "Self-adhesive labels, graphic films, industrial liners" },
-  { id: 26, name: "Release Base Paper (SCK)", cat: "Specialty", aliases: "SCK super calendared kraft release liner", img: "assets/img/grades/release-liners.jpg", apps: "Tapes, labels, adhesive converting liners" },
-  { id: 27, name: "Glassine Paper", cat: "Specialty", aliases: "glassine translucent release liner food barrier", img: "assets/img/grades/tracing-paper.jpg", apps: "Label release liners, protective interleaving, packaging" },
+  { id: 25, name: "Release Base Paper (CCK)", cat: "Specialty", aliases: "CCK clay coated kraft release base liner", img: "assets/img/grades/release-base-cck.jpg", apps: "Self-adhesive labels, graphic films, industrial liners" },
+  { id: 26, name: "Release Base Paper (SCK)", cat: "Specialty", aliases: "SCK super calendared kraft release liner", img: "assets/img/grades/release-base-sck.jpg", apps: "Tapes, labels, adhesive converting liners" },
+  { id: 27, name: "Glassine Paper", cat: "Specialty", aliases: "glassine translucent release liner food barrier", img: "assets/img/grades/glassine-paper.jpg", apps: "Label release liners, protective interleaving, packaging" },
   { id: 28, name: "Tracing Paper", cat: "Specialty", aliases: "tracing translucent drafting overlay architecture", img: "assets/img/grades/tracing-paper.jpg", apps: "Architecture, drafting, luxury print overlays" },
   { id: 29, name: "Decor Paper", cat: "Specialty", aliases: "decor laminate furniture interior base paper", img: "assets/img/grades/decor-paper.jpg", apps: "Laminates, furniture, interior surfaces" },
   { id: 30, name: "Self-Adhesive Paper (Gummed Paper)", cat: "Specialty", aliases: "self adhesive sticker gummed label paper", img: "assets/img/grades/self-adhesive-paper.jpg", apps: "Stickers, logistics & product labels" },
@@ -491,7 +491,8 @@ window.PP_GRADES = [
         return catOk && qOk;
       });
       if (mode === "featured" && !searchQuery.trim() && activeCat === "All") {
-        list = list.slice(0, 9);
+        var maxFeat = window.innerWidth <= 640 ? 6 : 9;
+        list = list.slice(0, maxFeat);
       }
       if (!list.length) {
         catalogGrid.innerHTML = '<div class="info-card" style="grid-column:1/-1"><h3>No grades matched your filter</h3><p>Try clearing the search box or switching category to All grades.</p></div>';
