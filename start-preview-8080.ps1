@@ -38,6 +38,9 @@ try {
     if (Test-Path -LiteralPath $full -PathType Leaf) {
       $ext = [System.IO.Path]::GetExtension($full).ToLowerInvariant()
       $ctx.Response.ContentType = if ($mime.ContainsKey($ext)) { $mime[$ext] } else { "application/octet-stream" }
+      $ctx.Response.Headers.Add("Cache-Control", "no-store, no-cache, must-revalidate")
+      $ctx.Response.Headers.Add("Pragma", "no-cache")
+      $ctx.Response.Headers.Add("Expires", "0")
       $bytes = [System.IO.File]::ReadAllBytes($full)
       $ctx.Response.ContentLength64 = $bytes.Length
       $ctx.Response.StatusCode = 200
